@@ -32,9 +32,10 @@ class topbar extends HTMLElement {
                         <tr align="center">
                             <td><a href="index.html" style="color: #FFFFFF; font-weight: bold; text-decoration: none;">Inicio</a></td>
                             <td><a href="panaderia.html" style="color: #FFFFFF; font-weight: bold; text-decoration: none;">Panadería</a></td>
-                            <td><a href="pasteleria.html" style="color: #FFFFFF; font-weight: bold; text-decoration: none;">Pastelería y Bollería</a></td>
                             <td><a href="empanadas.html" style="color: #FFFFFF; font-weight: bold; text-decoration: none;">Empanadas</a></td>
+                            <td><a href="pasteleria-bolleria.html" style="color: #FFFFFF; font-weight: bold; text-decoration: none;">Pastelería y Bollería</a></td>
                             <td><a href="contacto.html" style="color: #FFFFFF; font-weight: bold; text-decoration: none;">Contacto</a></td>
+                        
                         </tr>
                     </table>
                 </nav>
