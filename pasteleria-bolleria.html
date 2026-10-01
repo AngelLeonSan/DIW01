@@ -5,66 +5,12 @@
     <title>Migas amigas - Pastelería y Bollería</title>
     <link rel="icon" href="img/favicon.ico" />
     <link rel="stylesheet" href="css/estilos.css" />
+      <script src="./interfaces/topbar.js" defer></script>
+  <script src="./interfaces/footer.js" defer></script>
 </head>
 <body>
     <div id="contenedor">
-
-        <header>
-            <table class="maqueta cabecera">
-                <tr>
-                    <td class="logo">
-                        <a href="index.html">
-                            <img src="img/logo-migas-amigas.png" width="250" height="100"
-                                 alt="Logotipo de Migas amigas, volver a la portada" />
-                        </a>
-                    </td>
-                    <td class="eslogan">
-                        Pan de pueblo a los dos lados de la Raya
-                    </td>
-                    <td class="idioma">
-                        <a href="pasteleria-bolleria.html" title="Castellano">
-                            <img src="img/iconos/bandera-es.gif" width="24" height="16" alt="" /> ES
-                        </a>
-                        |
-                        <a href="pt/pastelaria.html" title="Português" hreflang="pt">
-                            <img src="img/iconos/bandera-pt.gif" width="24" height="16" alt="" /> PT
-                        </a>
-                    </td>
-                </tr>
-            </table>
-        </header>
-
-        <nav>
-            <table class="maqueta menu">
-                <tr>
-                    <td>
-                        <a href="index.html">
-                            <img src="img/iconos/casa.png" width="24" height="24" alt="" />Inicio
-                        </a>
-                    </td>
-                    <td>
-                        <a href="panaderia.html">
-                            <img src="img/iconos/espiga.png" width="24" height="24" alt="" />Panadería
-                        </a>
-                    </td>
-                    <td class="activo">
-                        <a href="pasteleria-bolleria.html">
-                            <img src="img/iconos/cruasan.png" width="24" height="24" alt="" />Pastelería-Bollería
-                        </a>
-                    </td>
-                    <td>
-                        <a href="empanadas.html">
-                            <img src="img/iconos/empanada.png" width="24" height="24" alt="" />Empanadas
-                        </a>
-                    </td>
-                    <td>
-                        <a href="contacto.html">
-                            <img src="img/iconos/sobre.png" width="24" height="24" alt="" />Contacto
-                        </a>
-                    </td>
-                </tr>
-            </table>
-        </nav>
+        <mi-topbar>  </mi-topbar>
 
         <nav aria-label="Estás en">
             <table class="maqueta">
@@ -215,29 +161,7 @@
             </section>
         </main>
 
-        <footer>
-            <table class="maqueta pie">
-                <tr>
-                    <td class="pie-contacto">
-                        <img src="img/iconos/chincheta.png" width="16" height="16" alt="Dirección" />
-                        C/ Mayor, 12 - [Pueblo], [Provincia]
-                        <br />
-                        <img src="img/iconos/telefono.png" width="16" height="16" alt="Teléfono" />
-                        000 000 000
-                    </td>
-                    <td class="pie-enlaces">
-                        <a href="contacto.html">Contacto</a> |
-                        <a href="aviso-legal.html">Aviso legal</a>
-                    </td>
-                    <td class="pie-derechos">
-                        <img src="img/logo-pequeno.png" width="100" height="40" alt="Migas amigas" />
-                        <br />
-                        &#169; 2026 Migas amigas
-                    </td>
-                </tr>
-            </table>
-        </footer>
-
+        <mi-footer></mi-footer>
     </div>
 </body>
 </html>
