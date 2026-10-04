@@ -98,7 +98,6 @@ const traduccionesPt = {
     "Pruebaaaaa": "Experimente",
     "Escribe aquí el contenido específico asignado a tu parte del proyecto...": "Escreva aqui o conteúdo específico atribuído à sua parte do projeto..."
 };
-
 //Igualamos pequeñas diferencias para que pueda traducir sin complicacion
 const normalizarTexto = (texto) => texto
     .replace(/\s+/g, " ")
@@ -109,12 +108,10 @@ const normalizarTexto = (texto) => texto
 const mapaPt = new Map(
     Object.entries(traduccionesPt).map(([original, traducido]) => [normalizarTexto(original), traducido])
 );
-
 //Guardamos los textos para recuperarlos 
 const textosOriginales = new WeakMap();
 const atributosOriginales = new WeakMap();
 const idiomaGuardado = "migas-amigas-idioma";
-
 
 //Recorremos la pagina y guardamos los textos a traducir
 const nodosTexto = [];
@@ -126,7 +123,6 @@ while (recorrido.nextNode()) {
         nodosTexto.push(nodo);
     }
 }
-
 //Traducimos texto alternativo
 const atributosTraducibles = [];
 document.querySelectorAll("img[alt], iframe[title]").forEach((elemento) => {
@@ -138,13 +134,10 @@ document.querySelectorAll("img[alt], iframe[title]").forEach((elemento) => {
                 [atributo]: original
             });
             atributosTraducibles.push({ elemento, atributo });
-    
             //Actualiza el idioma y sincroniza con los selectores
-
         }
     });
 });
-
                 // obligamos a que se compare el idioma seleccionado y se actualice al idioma sleccionado
 function aplicarIdioma(idioma, guardar = true) {
     const portugues = idioma === "pt";
@@ -158,24 +151,20 @@ function aplicarIdioma(idioma, guardar = true) {
 
         const espaciosIniciales = original.match(/^\s*/)[0];
         const espaciosFinales = original.match(/\s*$/)[0];
-
         nodo.nodeValue = traduccion
             ? `${espaciosIniciales}${traduccion}${espaciosFinales}`
             : original;
     });
-
     // Tradycimos alt y ttittle de imagenes 
     atributosTraducibles.forEach(({ elemento, atributo }) => {
         const original = atributosOriginales.get(elemento)[atributo];
         const traduccion = portugues ? mapaPt.get(normalizarTexto(original)) : null;
         elemento.setAttribute(atributo, traduccion || original);
     });
-
     // Se comprueba que el idioma seleccionado en el selector de idioma coincida con el idioma actual
     document.querySelectorAll(".desplegable-idioma").forEach((selector) => {
         selector.value = portugues ? "pt" : "es";
     });
-
     // Guardamos la seleccion para que se mantenga en otras
     if (guardar) {
         try {
@@ -185,12 +174,10 @@ function aplicarIdioma(idioma, guardar = true) {
         }
     }
 }
-
 // Actualizamos el selector al idioma seleccionado
 document.querySelectorAll(".desplegable-idioma").forEach((selector) => {
     selector.addEventListener("change", () => aplicarIdioma(selector.value));
 });
-
 //Cargamos el idioma guardado
 let idiomaInicial = "es";
 try {

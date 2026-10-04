@@ -133,6 +133,7 @@ body {
 
 .producto {
     flex-wrap: wrap;
+    
     gap: 20px;
     h2 {
         width: 100%;
@@ -146,7 +147,8 @@ body {
 
 }
 
-.producto img {
+.producto img,
+.imagen-contenedor img {
     display: block;
     width: 100%;
     max-width: 280px;

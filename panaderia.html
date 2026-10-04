@@ -1,39 +1,190 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <title>Panadería</title>
-    <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&amp;display=swap" />
+    <meta charset="UTF-8" />
+    <title>Migas Amigas - Panadería Artesanal</title>
 
-    <!-- Llamada al CSS estilos.css -->
-    <link rel="stylesheet" type="text/css" href="css/estilos.css">  
     <script src="./interfaces/topbar.js" defer></script>
     <script src="./interfaces/footer.js" defer></script>
     <script src="./interfaces/idioma.js" defer></script>
+
+    <!-- Fuentes de letras sacadas de Google Fonts -->
+    <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&amp;display=swap" />
+
+    <!-- Llamada al CSS estilos.css -->
+    <link rel="stylesheet" type="text/css" href="css/estilos.css" />
 </head>
+
 <body>
-  <mi-topbar>  </mi-topbar>
+    
+    <!----------- ENCABEZADO ------------->
+        
+    <header class="encabezado-principal">
+        <mi-topbar>  </mi-topbar>
+    </header>
+    
+    <main class="contenido-principal">
+        <!-- Abre una sección nueva en la página en la que colocaremos todo lo relacionado a panadería: introduccion, catalogos...-->>
+        <section class="seccion-panaderia">
+            <!-- Titulo de la seccion y breve subtitulo explicativo de esa seccion que queremos introducir al usuario-->>
+            <header class="seccion">
+                <h2>Nuestra selección de Panes Tradicionales</h2>
+                <p>Nuestros panes son elaborados diariamente con masa madre natural, harina de trigo de valsequillo y a la piedra, y largas fermentaciones
+                    que garantizan una corteza crujiente y una miga de las mejores del mundo.
+                </p>
+            </header>   
+            
+            <!-- En este apartado se redacta todo lo de los panes, imagen, explicacion y producto.-->>
+            <div class="catalogo-panes">
+                <article class="tarjeta-pan">
+                    <div class="imagen-contenedor">
+                        <img src="imagenes/panaderia/hogaza-centeno.webp" alt="Hogaza de Centeno Integral"/>
+                    </div>
+                    <div class="producto">
+                        <h3>Hogaza de Centeno Integral</h3>
+                        <p class="ingredientes"><strong>Ingredientes: </strong>Harina de trigo de fuerza, agua, masa madre natural y sal marina.</p>
+                        <p class="elaboracion"><strong>Elaboración: </strong>Amasado lento, fermentación en bloque de 18 horas en frío, formado manual y horneado sobre piedra.</p>
+                    </div>    
+                </article>
 
-     <!-- 3. ÁREA DE CONTENIDO PRINCIPAL (CADA MIEMBRO TRABAJA AQUÍ) -->
-        <tr>
-            <td style="padding: 30px;">
-                <main>
-                    
-                    <!-- ===============================S======================== -->
-                    <!-- ¡ATENCIÓN EQUIPO!                                       -->
-                    <!-- CADA PERSONA EDITA ÚNICAMENTE ESTA SECCIÓN SU ARCHIVO:  -->
-                    <!-- ======================================================= -->
-                    
-                    <section>
-                        <h2>Pruebaaaaa</h2>
-                        <p>Escribe aquí el contenido específico asignado a tu parte del proyecto...</p>
-                    </section>
+                <article class="tarjeta-pan">
+                    <div class="imagen-contenedor">
+                        <img src="imagenes/panaderia/chapata.jpg" alt="Chapata Tradicional"/>
+                    </div>
+                    <div class="producto">
+                        <h3>Chapata Tradicional</h3>
+                        <p class="ingredientes"><strong>Ingredientes: </strong>Harina de trigo de alta hidratación, agua, levadura fresca, aceite de oliva y sal</p>
+                        <p class="elaboracion"><strong>Elaboración: </strong>Masa con 80% de agua, pliegues sucesivos para crear alvéolos grandes y cocción rápida a alta temperatura.</p>
+                    </div>    
+                </article>
 
+                <article class="tarjeta-pan">
+                    <div class="imagen-contenedor">
+                        <img src="imagenes/panaderia/puño.jpg" alt="Pan de Puño de Ingenio"/>
+                    </div>
+                    <div class="producto">
+                        <h3>Pan de Puño de Ingenio</h3>
+                        <p class="ingredientes"><strong>Ingredientes: </strong></p>
+                        <p class="elaboracion"><strong>Elaboración: </strong></p>
+                    </div>    
+                </article>
 
-                </main>
-            </td>
-        </tr> 
-        <br>
-        <mi-footer></mi-footer>
+                <article class="tarjeta-pan">
+                    <div class="imagen-contenedor">
+                        <img src="imagenes/panaderia/pan-candeal.webp" alt="Pan de Candeal"/>
+                    </div>
+                    <div class="producto">
+                        <h3>Pan de Candeal</h3>
+                        <p class="ingredientes"><strong>Ingredientes: </strong>Harina de trigo candeal (baja hidratación), agua, masa madre y sal.</p>
+                        <p class="elaboracion"><strong>Elaboración: </strong>Refinado por cilindros para eliminar el aire, dando como resultado una miga refinada, blanca y apretada.</p>
+                    </div>    
+                </article>
+
+                <article class="tarjeta-pan">
+                    <div class="imagen-contenedor">
+                        <img src="imagenes/panaderia/espelta-integral.webp" alt="Hogaza de Espelta Integral"/>
+                    </div>
+                    <div class="producto">
+                        <h3>Hogaza de Espelta Integral</h3>
+                        <p class="ingredientes"><strong>Ingredientes: </strong>Harina ecológica de espelta integral, agua, masa madre de espelta y sal.</p>
+                        <p class="elaboracion"><strong>Elaboración: </strong>Amasado suave para proteger el gluten delicado de la espelta, reposo prolongado y formado en banetón.</p>
+                    </div>    
+                </article>
+
+                <article class="tarjeta-pan">
+                    <div class="imagen-contenedor">
+                        <img src="imagenes/panaderia/multicereales.jpg" alt="Pan Multicereales y Semillas"/>
+                    </div>
+                    <div class="producto">
+                        <h3>Pan Multicereales y Semillas</h3>
+                        <p class="ingredientes"><strong>Ingredientes: </strong>Harina de trigo, centeno, pipas de girasol, sésamo, lino dorado, avena, agua y sal.</p>
+                        <p class="elaboracion"><strong>Elaboración: </strong>Semillas tostadas previamente e incorporadas a la masa, rebozado exterior con copos de avena antes del horneado.</p>
+                    </div>    
+                </article>
+
+                <article class="tarjeta-pan">
+                    <div class="imagen-contenedor">
+                        <img src="imagenes/panaderia/baguette.webp" alt="Baguette Parisina"/>
+                    </div>
+                    <div class="producto">
+                        <h3>Baguette Parisina</h3>
+                        <p class="ingredientes"><strong>Ingredientes: </strong>Harina T65 francesa, agua, prefermento poolish, levadura y sal.</p>
+                        <p class="elaboracion"><strong>Elaboración: </strong>Formado en barra fina con 5 cortes diagonales limpios, horneada con inyección de vapor intenso.</p>
+                    </div>    
+                </article>
+
+                <article class="tarjeta-pan">
+                    <div class="imagen-contenedor">
+                        <img src="imagenes/panaderia/pasas.jpg" alt="Pan de Maíz y Pasas"/>
+                    </div>
+                    <div class="producto">
+                        <h3>Pan de Maíz y Pasas</h3>
+                        <p class="ingredientes"><strong>Ingredientes: </strong>Harina de maíz amarillo, harina de trigo, pasas, agua, masa madre y sal.</p>
+                        <p class="elaboracion"><strong>Elaboración: </strong>Escaldado previo de la harina de maíz para potenciar su dulzor natural y horneado en molde de chapa.</p>
+                    </div>    
+                </article>
+
+                <article class="tarjeta-pan">
+                    <div class="imagen-contenedor">
+                        <img src="imagenes/panaderia/huevo.webp" alt="Pan de Huevo"/>
+                    </div>
+                    <div class="producto">
+                        <h3>Pan de Huevo</h3>
+                        <p class="ingredientes"><strong>Ingredientes: </strong>Harina de trigo, huevos, azúcar, leche, manteca o mantequilla, levadura, un toque de matalahúva (anís) y sal</p>
+                        <p class="elaboracion"><strong>Elaboración: </strong>Amasado enriquecido con huevo y leche hasta obtener una textura suave y abiochada, fermentación reposada en moldes y barnizado con yema antes de hornear para lograr su característica corteza dorada y brillante.</p>
+                    </div>    
+                </article>
+
+                <article class="tarjeta-pan">
+                    <div class="imagen-contenedor">
+                        <img src="imagenes/panaderia/pasas.jpg" alt="Pan de Maíz y Pasas"/>
+                    </div>
+                    <div class="producto">
+                        <h3>Pan de Maíz y Pasas</h3>
+                        <p class="ingredientes"><strong>Ingredientes: </strong>Harina de maíz amarillo, harina de trigo, pasas, agua, masa madre y sal.</p>
+                        <p class="elaboracion"><strong>Elaboración: </strong>Escaldado previo de la harina de maíz para potenciar su dulzor natural y horneado en molde de chapa.</p>
+                    </div>    
+                </article>
+
+                <article class="tarjeta-pan">
+                    <div class="imagen-contenedor">
+                        <img src="imagenes/panaderia/mollete.jpg" alt="Mollete Tradicional"/>
+                    </div>
+                    <div class="producto">
+                        <h3>Mollete Tradicional</h3>
+                        <p class="ingredientes"><strong>Ingredientes: </strong>Harina floja de trigo, agua, un toque de manteca, levadura y sal.</p>
+                        <p class="elaboracion"><strong>Elaboración: </strong>Cocción corta y suave para obtener un pan de corteza blanda, blanquecina y miga muy esponjosa.</p>
+                    </div>    
+                </article>
+
+                <article class="tarjeta-pan">
+                    <div class="imagen-contenedor">
+                        <img src="imagenes/panaderia/higo.jpg" alt="Hogaza de Nueces e Higos"/>
+                    </div>
+                    <div class="producto">
+                        <h3>Hogaza de Nueces e Higos</h3>
+                        <p class="ingredientes"><strong>Ingredientes: </strong>Harina de trigo semiintegral, nueces troceadas, higos secos, masa madre, agua y sal.</p>
+                        <p class="elaboracion"><strong>Elaboración: </strong>Fermentación lenta de 24 horas que combina el toque crujiente del fruto seco con el dulzor del higo.</p>
+                    </div>    
+                </article>
+
+                <article class="tarjeta-pan">
+                    <div class="imagen-contenedor">
+                        <img src="imagenes/panaderia/vienna.jpg" alt="Panecillos de Viena"/>
+                    </div>
+                    <div class="producto">
+                        <h3>Panecillos de Viena</h3>
+                        <p class="ingredientes"><strong>Ingredientes: </strong>Harina de trigo, leche, mantequilla, un toque de azúcar, levadura y sal.</p>
+                        <p class="elaboracion"><strong>Elaboración: </strong>Amasado enriquecido con lácteos, formado en panecillos ovales y corte central antes de hornear suavemente.</p>
+                    </div>    
+                </article>
+            </div>
+
+            
+        </section>    
+    </main>  
+
+    <mi-footer></mi-footer>
+
 </body>
 </html>
