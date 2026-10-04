@@ -8,7 +8,7 @@ body {
 /* IMAGEN + FILTRO CLARO (BANNER) */
 .banner-principal {
     position: relative;
-    background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url('ruta/a/tu-imagen-de-fondo.jpg');
+    background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url('../imagenes/panaderia.jpg');
     background-size: cover;
     background-position: center;
     padding: 40px 20px;
@@ -130,5 +130,75 @@ body {
 
 
 /* ESTILOS RELATIVOS A LA SEPARACIÓN DE PRODUCTOS */
+
+.producto {
+    flex-wrap: wrap;
+    gap: 20px;
+    h2 {
+        width: 100%;
+        text-align: center;
+        margin-bottom: 20px;
+    }
+    h3 {
+        margin-top: 10px;
+        color: #000000;
+    }
+
+}
+
+.producto img {
+    display: block;
+    width: 100%;
+    max-width: 280px;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+video {
+    display: block;
+    width: 100%;
+    max-width: 640px;
+    height: auto;
+    margin: 0 auto;
+}
+
+.tabla-secciones {
+    width: 100%;
+    border-collapse: collapse;
+    align-items: center;
+    margin-top: 20px;
+    border-color: #000000;
+    font-size: 18px;
+}
+
+.tabla-secciones caption h1 {
+    margin: 0 0 12px;
+    font-size: 26px;
+}
+
+.tabla-secciones th,
+.tabla-secciones td {
+    border: 1px solid #000000;
+    padding: 14px 16px;
+}
+
+.boton-seccion {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    color: inherit;
+    text-align: center;
+    text-decoration: none;
+}
+
+.boton-seccion img {
+    width: 84px;
+    height: 84px;
+    object-fit: contain;
+    transition: transform 0.2s ease;
+}
+
+
+
 
 

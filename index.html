@@ -1,70 +1,89 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
     <title>Migas Amigas - Panadería Artesanal</title>
 
+    <script src="./interfaces/topbar.js" defer></script>
+    <script src="./interfaces/footer.js" defer></script>
+    <script src="./interfaces/idioma.js" defer></script>
     <!-- Fuentes de letras sacadas de Google Fonts -->
-    <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&amp;display=swap" />
+    <link rel="stylesheet" type="text/css"
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&amp;display=swap" />
 
     <!-- Llamada al CSS estilos.css -->
     <link rel="stylesheet" type="text/css" href="css/estilos.css" />
+
+
 </head>
 
 <body>
-    
-    <!----------- ENCABEZADO / IDENTIFICACIÓN ------------->
-        
+
+
     <header class="encabezado-principal">
-
-        <!-- LOGO PNG + Fondo + Capa Oscura -->
-        <div class="banner-principal">
-
-            <img src="imagenes/panaderia.jpg" alt="Fondo Encabezado" class="imagen-fondo-encabezado">
-
-            <div class="capa-oscura"></div>
-
-            
-            <div class="contenedor-logo">
-                <a href="index.html">
-                    <img src="imagenes/logo.png" alt="Migas Amigas Logo" />
-                </a>
-            </div>
-            
-
-            <div class="selector-idioma">
-                <select class="desplegable-idioma" onchange="location = this.value;">
-                    <option value="panaderia.html" selected>Español</option>
-                    <option value="panaderia_pt.html">Português</option>
-                </select>
-            </div>
-        </div>    
-        
-        
-        <!-- Navegación que se encuentra por debajo de la imagen y el logo -->
-        <nav class="navegacion-principal">
-            <div class="contenedor-nav">
-                <ul class="menu-paginas">
-                    <li><a href="index.html">Inicio</a></li>
-                    <li><a href="panaderia.html">Panadería</a></li>
-                    <li><a href="pasteleria.html">Pastelería y Bollería</a></li>
-                    <li><a href="empanadas.html">Empanadas</a></li>
-                    <li><a href="contacto.html">Contacto</a></li>
-                </ul>    
-            </div>
-        </nav>    
+        <mi-topbar></mi-topbar>
     </header>
-    
+
     <main class="contenido-principal">
         <section>
-            <h2>Bienvenido a Migas Amigas</h2>
-            <p>Contenido principal de la página...</p>
-        </section>    
-    </main>  
+            <h1>Panadería Artesanal Cerca de la Frontera</h1>
+            <p>En Migas Amigas, nos enorgullece ofrecer productos de panadería artesanal de la más alta calidad.
+                Nuestra pasión por la panadería se refleja en cada uno de nuestros productos, elaborados con
+                ingredientes frescos y técnicas tradicionales.</p>
 
-    <footer class="footer-principal">
-        <p>&copy; 2026 Panadería Migas Amigas — Negocio Familiar de Frontera.</p>
-    </footer>    
+        </section>
+            <video controls>
+                <source src="imagenes/animacion/animacion-pan.mp4" type="video/mp4" />
+                Tu navegador no puede reproducir este vídeo.
+            </video>
+        <table class="tabla-secciones">
+            <caption><h1>Descubre nuestros productos</h1></caption>
+            <thead>
+                <tr>
+                    <th scope="col">Sección</th>
+                    <th scope="col">Qué encontrarás</th>
+                    <th scope="col">Acceso</th>
+                </tr>
+            </thead>
 
+            <tbody class="tabla-secciones">
+                <tr>
+                    <th scope="row">Panadería</th>
+                    <td>Panes artesanos elaborados cada día.</td>
+                    <td>
+                        <a class="boton-seccion" href="panaderia.html">
+                            <img src="imagenes/buttoms/pan.png" alt="" />
+                            <span>Ver panes</span>
+                        </a>
+                    </td>
+                </tr>
+                <tr>
+                    <th scope="row">Pastelería y bollería</th>
+                    <td>Dulces y bollería preparados en el obrador.</td>
+                    <td>
+                        <a class="boton-seccion" href="pasteleria-bolleria.html">
+                            <img src="imagenes/buttoms/bolleria.png" alt="" />
+                            <span>Ver dulces</span>
+                        </a>
+                    </td>
+                </tr>
+                <tr>
+                    <th scope="row">Empanadas</th>
+                    <td>Empanadas con distintos rellenos.</td>
+                    <td>
+                        <a class="boton-seccion" href="empanadas.html">
+                            <img src="imagenes/buttoms/empanada.png" alt="" />
+                            <span>Ver empanadas</span>
+                        </a>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </main>
+
+
+    <mi-footer></mi-footer>
 </body>
+
 </html>

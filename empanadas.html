@@ -1,34 +1,80 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
-  <meta charset="UTF-8">
-  <title>Empanadas</title>
-  <script src="./interfaces/topbar.js" defer></script>
-  <script src="./interfaces/footer.js" defer></script>
+    <meta charset="UTF-8">
+    <title>Empanadas</title>
+
+    <link rel="stylesheet" type="text/css"
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&amp;display=swap" />
+
+    <!-- Llamada al CSS estilos.css -->
+    <link rel="stylesheet" type="text/css" href="css/estilos.css">
+    <script src="./interfaces/topbar.js" defer></script>
+    <script src="./interfaces/footer.js" defer></script>
+    <script src="./interfaces/idioma.js" defer></script>
 </head>
+
 <body>
-  <mi-topbar>  </mi-topbar>
+    <header class="encabezado-principal">
+        <mi-topbar></mi-topbar>
+    </header>
 
-     <!-- 3. ÁREA DE CONTENIDO PRINCIPAL (CADA MIEMBRO TRABAJA AQUÍ) -->
-        <tr>
-            <td style="padding: 30px;">
-                <main>
-                    
-                    <!-- ===============================S======================== -->
-                    <!-- ¡ATENCIÓN EQUIPO!                                       -->
-                    <!-- CADA PERSONA EDITA ÚNICAMENTE ESTA SECCIÓN SU ARCHIVO:  -->
-                    <!-- ======================================================= -->
-                    
-                    <section>
-                        <h2>Pruebaaaaa</h2>
-                        <p>Escribe aquí el contenido específico asignado a tu parte del proyecto...</p>
-                    </section>
+            <main>
+                <section>
+                    <h2>Empanadas</h2>
+                    <p>Descubre nuestra deliciosa seleccion de empanadas hechas con ingredientes frescos y recetas
+                        tradicionales</p>
+                </section>
 
+                <div class="producto">
+                    <h3>Masa de Empanada</h3>
+                    <p><strong>Ingredientes:</strong> harina, manteca/aceite , agua , sal, pimenton dulce.</p>
+                    <p><strong>Elaboración:</strong> Mezclamos los ingredientes hasta obtener una masa suave y
+                        homogénea, la dejamos reposar y luego la estiramos para formar las empanadas</p>
+                    <img src="imagenes/empanadas/masa.jpg" alt="Masa de empanada">
 
-                </main>
-            </td>
-        </tr> 
-        <br>
-        <mi-footer></mi-footer>
+                </div>
+
+                <div class="producto">
+                    <h3>Empanada de Atún</h3>
+                    <p><strong>Ingredientes:</strong> atún enlatado, cebolla, pimiento, huevo duro y especias.</p>
+                    <p><strong>Elaboración:</strong> Rellenamos la masa con la mezcla de atún y verduras, cerramos y
+                        horneamos hasta dorar.</p>
+                <img src="imagenes/empanadas/empanada_atun.jpg" alt="Empanada de atún">
+
+                </div>
+
+                <div class="producto">
+                    <h3>Empanada de Carne</h3>
+                    <p><strong>Ingredientes:</strong> carne picada, cebolla, pimiento, huevo duro y especias.</p>
+                    <p><strong>Elaboración:</strong> Rellenamos la masa con la mezcla de carne y verduras, cerramos y
+                        horneamos hasta dorar</p>
+                    <img src="imagenes/empanadas/empanada_carne.jpg" alt="Empanada de carne">
+
+                </div>
+
+                <div class="producto">
+                    <h3>Empanada de Pollo</h3>
+                    <p><strong>Ingredientes:</strong> pollo cocido, cebolla, pimiento, huevo duro y especias.</p>
+                    <p><strong>Elaboración:</strong> Rellenamos la masa con la mezcla de pollo y verduras, cerramos y
+                        horneamos hasta dorar</p>
+                    <img src="imagenes/empanadas/empanada_pollo_verduras.jpg" alt="Empanada de pollo">
+                </div>
+
+                <div class="producto">
+                    <h3>Empanada de Espinacas</h3>
+                    <p><strong>Ingredientes:</strong> espinacas frescas, queso, cebolla y especias.</p>
+                    <p><strong>Elaboración:</strong> Rellenamos la masa con la mezcla de espinacas y queso, cerramos y
+                        horneamos hasta dorar</p>
+                    <img src="imagenes/empanadas/empanada_espinaca.jpg" alt="Empanada de espinacas">
+
+                </div>
+
+            </main>
+     
+    <br>
+    <mi-footer></mi-footer>
 </body>
+
 </html>

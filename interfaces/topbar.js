@@ -4,45 +4,39 @@ class topbar extends HTMLElement {
     connectedCallback() { 
         //Insertamos el contenido HTML
         this.innerHTML = `
-        <table border="0" width="100%" cellpadding="0" cellspacing="0" align="center">
-        
-        <!-- 1. ENCABEZADO / IDENTIFICACIÓN -->
-        <tr>
-            <td align="center" bgcolor="#D4A373" style="padding: 20px;">
-                <header>
-                    <!-- Cartel del local -->
-                    <h1 style="margin: 0; color: #FFFFFF; font-family: Georgia, serif; font-size: 36px;">Migas amigas</h1>
-                    <p style="margin: 5px 0 15px 0; color: #FAEDCD; font-style: italic;">Panadería Tradicional en la Frontera</p>
-                    
-                    <!-- Selector de idioma (Estructura bilingüe) -->
-                    <div style="font-size: 14px;">
-                        <strong>Idioma / Idioma:</strong> 
-                        <a href="index.html" style="color: #FFFFFF;">Castellano</a> | 
-                        <a href="index_pt.html" style="color: #FFFFFF;">Português</a>
-                    </div>
-                </header>
-            </td>
-        </tr>
+        <!-- LOGO PNG + Fondo + Capa Oscura -->
+        <div class="banner-principal">
 
-        <!-- 2. NAVEGACIÓN PRINCIPAL -->
-        <tr>
-            <td bgcolor="#A3B18A" style="padding: 10px;">
-                <nav>
-                    <table border="0" width="80%" align="center" cellpadding="5" cellspacing="0">
-                        <tr align="center">
-                            <td><a href="index.html" style="color: #FFFFFF; font-weight: bold; text-decoration: none;">Inicio</a></td>
-                            <td><a href="panaderia.html" style="color: #FFFFFF; font-weight: bold; text-decoration: none;">Panadería</a></td>
-                            <td><a href="empanadas.html" style="color: #FFFFFF; font-weight: bold; text-decoration: none;">Empanadas</a></td>
-                            <td><a href="pasteleria-bolleria.html" style="color: #FFFFFF; font-weight: bold; text-decoration: none;">Pastelería y Bollería</a></td>
-                            <td><a href="contacto.html" style="color: #FFFFFF; font-weight: bold; text-decoration: none;">Contacto</a></td>
-                        
-                        </tr>
-                    </table>
-                </nav>
-            </td>
-        </tr>
-        
-        </table>
+            <img src="imagenes/panaderia.jpg" alt="Fondo Encabezado" class="imagen-fondo-encabezado">
+
+            <div class="capa-oscura"></div>
+
+            <div class="contenedor-logo">
+                <a href="index.html">
+                    <img src="imagenes/logo.png" alt="Migas Amigas Logo" />
+                </a>
+            </div>
+
+            <div class="selector-idioma">
+                <select class="desplegable-idioma" aria-label="Idioma">
+                    <option value="es">Español</option>
+                    <option value="pt">Português</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- Navegación que se encuentra por debajo de la imagen y el logo -->
+        <nav class="navegacion-principal">
+            <div class="contenedor-nav">
+                <ul class="menu-paginas">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="panaderia.html">Panadería</a></li>
+                    <li><a href="pasteleria-bolleria.html">Pastelería y Bollería</a></li>
+                    <li><a href="empanadas.html">Empanadas</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+        </nav>
         `;
         //Obtenemos la ruta de la pagina actual para decidir cual marcar
         const ficheroActual = location.pathname.split("/").pop(); 
