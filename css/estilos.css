@@ -1,0 +1,134 @@
+body {
+    margin: 0;
+    background-color: #FAEDCD;
+    color: #333333;
+    font-family: 'Cormorant Garamond', serif;
+}
+
+/* IMAGEN + FILTRO CLARO (BANNER) */
+.banner-principal {
+    position: relative;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url('ruta/a/tu-imagen-de-fondo.jpg');
+    background-size: cover;
+    background-position: center;
+    padding: 40px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    min-height: 180px;
+}
+
+.imagen-fondo-encabezado {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 1;
+}
+
+.capa-oscura {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255, 255, 255, 0.65);
+    z-index: 2;
+}
+
+/* LOGO PNG */
+.contenedor-logo img {
+    max-height: 180px;
+    width: auto;
+    display: block;
+    position: relative;
+    z-index: 3;
+}
+
+/* MENÚ DE NAVEGACIÓN Y DESPLEGABLE DE IDIOMA */
+.navegacion-principal {
+    background-color: #d4a373;
+    padding: 12px;
+    width: 100%
+}
+
+.contenedor-nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+    gap: 25px;
+}
+
+.menu-paginas {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 20px;
+}
+
+.menu-paginas a {
+    color: #333333;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 18px;
+    transition: opacity 0.2s;
+}
+
+.menu-paginas a:hover {
+    opacity: 0.8;
+    text-decoration: underline;
+}
+
+.selector-idioma {
+    position: absolute;
+    right: 20px;
+    top: 50px;
+    transform: translateY(-50%);
+    z-index: 3;
+}
+
+/* DESPLEGABLE DE IDIOMA */
+.desplegable-idioma {
+    background-color: rgba(255, 255, 255, 0.15);
+    color: #FFFFFF;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    padding: 6px 12px;
+    font-family: inherit;
+    font-size: 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    outline: none;
+    position: relative;
+    z-index: 4;
+}
+
+.desplegable-idioma option {
+    background-color: #333333;
+    color: #FFFFFF;
+}
+
+.contenido-principal {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.footer-principal {
+    background-color: #1A1A1A;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+}
+
+
+/* ESTILOS RELATIVOS A LA SEPARACIÓN DE PRODUCTOS */
+
+

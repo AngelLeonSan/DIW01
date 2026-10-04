@@ -1,167 +1,124 @@
 <!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es">
+<html lang="es">
 <head>
-    <meta charset="utf-8" />
-    <title>Migas amigas - Pastelería y Bollería</title>
-    <link rel="icon" href="img/favicon.ico" />
-    <link rel="stylesheet" href="css/estilos.css" />
-      <script src="./interfaces/topbar.js" defer></script>
-  <script src="./interfaces/footer.js" defer></script>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <title>Migas Amigas - Pastelería y Bollería</title>
+
+    <!-- Fuentes de letras sacadas de Google Fonts -->
+    <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&amp;display=swap" />
+
+    <!-- Llamada al CSS estilos.css -->
+    <link rel="stylesheet" type="text/css" href="css/estilos.css" />
 </head>
+
 <body>
-    <div id="contenedor">
-        <mi-topbar>  </mi-topbar>
 
-        <nav aria-label="Estás en">
-            <table class="maqueta">
-                <tr>
-                    <td class="migas">
-                        <a href="index.html">Inicio</a> &gt; Pastelería-Bollería
-                    </td>
-                </tr>
-            </table>
+    <!----------- ENCABEZADO / IDENTIFICACIÓN ------------->
+
+    <header class="encabezado-principal">
+
+        <!-- LOGO PNG + Fondo + Capa Oscura -->
+        <div class="banner-principal">
+
+            <img src="imagenes/panaderia.jpg" alt="Fondo Encabezado" class="imagen-fondo-encabezado">
+
+            <div class="capa-oscura"></div>
+
+            <div class="contenedor-logo">
+                <a href="index.html">
+                    <img src="imagenes/logo.png" alt="Migas Amigas Logo" />
+                </a>
+            </div>
+
+            <div class="selector-idioma">
+                <select class="desplegable-idioma" onchange="location = this.value;">
+                    <option value="pasteleria.html" selected>Español</option>
+                    <option value="pasteleria_pt.html">Português</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- Navegación que se encuentra por debajo de la imagen y el logo -->
+        <nav class="navegacion-principal">
+            <div class="contenedor-nav">
+                <ul class="menu-paginas">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="panaderia.html">Panadería</a></li>
+                    <li><a href="pasteleria.html">Pastelería y Bollería</a></li>
+                    <li><a href="empanadas.html">Empanadas</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
         </nav>
+    </header>
 
-        <main>
-            <section>
-                <h1>Pastelería y Bollería</h1>
-                <p>Cada mañana hacemos a mano estos dulces con mantequilla, huevos de la zona y harina de trigo.</p>
+    <main class="contenido-principal">
+        <section>
+            <h2>Pastelería y Bollería</h2>
+            <p>Cada mañana hacemos a mano estos dulces con mantequilla, huevos de la zona y harina de trigo.</p>
 
-                <table class="productos">
+            <div class="producto">
+                <img src="imagenes/bolleria/magdalenas.webp" alt="Magdalenas" />
+                <h3>Magdalenas</h3>
+                <p><strong>Ingredientes:</strong> harina, huevos, azúcar, aceite de oliva y ralladura de limón.</p>
+                <p><strong>Elaboración:</strong> batimos huevos y azúcar, añadimos el resto, rellenamos los moldes de papel y horneamos 18 minutos.</p>
+            </div>
 
-                    <tr>
-                        <td class="ficha">
-                            <article>
-                                <table>
-                                    <tr>
-                                        <td><img src="img/pasteleria-bolleria/magdalenas.webp" alt="Magdalenas" /></td>
-                                        <td>
-                                            <h2>Magdalenas</h2>
-                                            <p><b>Ingredientes:</b> harina, huevos, azúcar, aceite de oliva y ralladura de limón.</p>
-                                            <p><b>Elaboración:</b> batimos huevos y azúcar, añadimos el resto, rellenamos los moldes de papel y horneamos 18 minutos.</p>
-                                        </td>
-                                    </tr>
-                                </table>
-                            </article>
-                        </td>
-                        <td class="hueco"></td>
-                        <td class="ficha">
-                            <article>
-                                <table>
-                                    <tr>
-                                        <td><img src="img/pasteleria-bolleria/croissant.webp" alt="Croissant" /></td>
-                                        <td>
-                                            <h2>Cruasanes</h2>
-                                            <p><b>Ingredientes:</b> harina, mantequilla, leche, azúcar, levadura y sal.</p>
-                                            <p><b>Elaboración:</b> masa hojaldrada con mantequilla y tres pliegues, se enrolla en forma de media luna, fermenta 2 horas y se hornea.</p>
-                                        </td>
-                                    </tr>
-                                </table>
-                            </article>
-                        </td>
-                    </tr>
+            <div class="producto">
+                <img src="imagenes/bolleria/croissant.webp" alt="Cruasán" />
+                <h3>Cruasanes</h3>
+                <p><strong>Ingredientes:</strong> harina, mantequilla, leche, azúcar, levadura y sal.</p>
+                <p><strong>Elaboración:</strong> masa hojaldrada con mantequilla y tres pliegues, se enrolla en forma de media luna, fermenta 2 horas y se hornea.</p>
+            </div>
 
-                    <tr>
-                        <td class="ficha">
-                            <article>
-                                <table>
-                                    <tr>
-                                        <td><img src="img/pasteleria-bolleria/napolitana.webp" alt="Napolitana de chocolate" /></td>
-                                        <td>
-                                            <h2>Napolitanas de chocolate</h2>
-                                            <p><b>Ingredientes:</b> masa de hojaldre, chocolate negro y huevo para pintar.</p>
-                                            <p><b>Elaboración:</b> cortamos rectángulos de hojaldre, ponemos una barrita de chocolate, doblamos, pintamos con huevo y horneamos.</p>
-                                        </td>
-                                    </tr>
-                                </table>
-                            </article>
-                        </td>
-                        <td class="hueco"></td>
-                        <td class="ficha">
-                            <article>
-                                <table>
-                                    <tr>
-                                        <td><img src="img/pasteleria-bolleria/ensaimada.webp" alt="Ensaimada" /></td>
-                                        <td>
-                                            <h2>Ensaimadas</h2>
-                                            <p><b>Ingredientes:</b> harina de fuerza, huevos, azúcar, manteca de cerdo y azúcar glas.</p>
-                                            <p><b>Elaboración:</b> estiramos la masa muy fina, la untamos de manteca, la enrollamos en espiral y dejamos fermentar toda la noche.</p>
-                                        </td>
-                                    </tr>
-                                </table>
-                            </article>
-                        </td>
-                    </tr>
+            <div class="producto">
+                <img src="imagenes/bolleria/napolitana.webp" alt="Napolitana de chocolate" />
+                <h3>Napolitanas de chocolate</h3>
+                <p><strong>Ingredientes:</strong> masa de hojaldre, chocolate negro y huevo para pintar.</p>
+                <p><strong>Elaboración:</strong> cortamos rectángulos de hojaldre, ponemos una barrita de chocolate, doblamos, pintamos con huevo y horneamos.</p>
+            </div>
 
-                    <tr>
-                        <td class="ficha">
-                            <article>
-                                <table>
-                                    <tr>
-                                        <td><img src="img/pasteleria-bolleria/rosquillas.webp" alt="Rosquillas de anís" /></td>
-                                        <td>
-                                            <h2>Rosquillas de anís</h2>
-                                            <p><b>Ingredientes:</b> harina, huevos, azúcar, aceite, anís y ralladura de naranja.</p>
-                                            <p><b>Elaboración:</b> hacemos bolitas de masa, las abrimos con el dedo, las freímos en aceite de oliva y las pasamos por azúcar.</p>
-                                        </td>
-                                    </tr>
-                                </table>
-                            </article>
-                        </td>
-                        <td class="hueco"></td>
-                        <td class="ficha">
-                            <article>
-                                <table>
-                                    <tr>
-                                        <td><img src="img/pasteleria-bolleria/pastel-nata.webp" alt="Pastel de nata" /></td>
-                                        <td>
-                                            <h2>Pasteles de nata</h2>
-                                            <p><b>Ingredientes:</b> hojaldre, leche, nata, yemas de huevo, azúcar y canela.</p>
-                                            <p><b>Elaboración:</b> forramos moldes pequeños con hojaldre, los rellenamos de crema y los horneamos muy fuerte hasta que se tuestan por arriba.</p>
-                                        </td>
-                                    </tr>
-                                </table>
-                            </article>
-                        </td>
-                    </tr>
+            <div class="producto">
+                <img src="imagenes/bolleria/ensaimada.webp" alt="Ensaimada" />
+                <h3>Ensaimadas</h3>
+                <p><strong>Ingredientes:</strong> harina de fuerza, huevos, azúcar, manteca de cerdo y azúcar glas.</p>
+                <p><strong>Elaboración:</strong> estiramos la masa muy fina, la untamos de manteca, la enrollamos en espiral y dejamos fermentar toda la noche.</p>
+            </div>
 
-                    <tr>
-                        <td class="ficha">
-                            <article>
-                                <table>
-                                    <tr>
-                                        <td><img src="img/pasteleria-bolleria/palmera.webp" alt="Palmera de hojaldre" /></td>
-                                        <td>
-                                            <h2>Palmeras de hojaldre</h2>
-                                            <p><b>Ingredientes:</b> masa de hojaldre y azúcar.</p>
-                                            <p><b>Elaboración:</b> espolvoreamos azúcar sobre el hojaldre, doblamos los dos lados hacia el centro, cortamos en tiras y horneamos.</p>
-                                        </td>
-                                    </tr>
-                                </table>
-                            </article>
-                        </td>
-                        <td class="hueco"></td>
-                        <td class="ficha">
-                            <article>
-                                <table>
-                                    <tr>
-                                        <td><img src="img/pasteleria-bolleria/tarta-almendra.webp" alt="Tarta de almendra" /></td>
-                                        <td>
-                                            <h2>Tarta de almendra</h2>
-                                            <p><b>Ingredientes:</b> almendra molida, huevos, azúcar, ralladura de limón y azúcar glas.</p>
-                                            <p><b>Elaboración:</b> mezclamos todo sin harina, horneamos 35 minutos y decoramos con azúcar glas por encima.</p>
-                                        </td>
-                                    </tr>
-                                </table>
-                            </article>
-                        </td>
-                    </tr>
+            <div class="producto">
+                <img src="imagenes/bolleria/rosquillas.webp" alt="Rosquillas de anís" />
+                <h3>Rosquillas de anís</h3>
+                <p><strong>Ingredientes:</strong> harina, huevos, azúcar, aceite, anís y ralladura de naranja.</p>
+                <p><strong>Elaboración:</strong> hacemos bolitas de masa, las abrimos con el dedo, las freímos en aceite de oliva y las pasamos por azúcar.</p>
+            </div>
 
-                </table>
-            </section>
-        </main>
+            <div class="producto">
+                <img src="imagenes/bolleria/pastel-nata.webp" alt="Pastel de nata" />
+                <h3>Pasteles de nata</h3>
+                <p><strong>Ingredientes:</strong> hojaldre, leche, nata, yemas de huevo, azúcar y canela.</p>
+                <p><strong>Elaboración:</strong> forramos moldes pequeños con hojaldre, los rellenamos de crema y los horneamos muy fuerte hasta que se tuestan por arriba.</p>
+            </div>
 
-        <mi-footer></mi-footer>
-    </div>
+            <div class="producto">
+                <img src="imagenes/bolleria/palmera.webp" alt="Palmera de hojaldre" />
+                <h3>Palmeras de hojaldre</h3>
+                <p><strong>Ingredientes:</strong> masa de hojaldre y azúcar.</p>
+                <p><strong>Elaboración:</strong> espolvoreamos azúcar sobre el hojaldre, doblamos los dos lados hacia el centro, cortamos en tiras y horneamos.</p>
+            </div>
+
+            <div class="producto">
+                <img src="imagenes/bolleria/tarta-almendra.webp" alt="Tarta de almendra" />
+                <h3>Tarta de almendra</h3>
+                <p><strong>Ingredientes:</strong> almendra molida, huevos, azúcar, ralladura de limón y azúcar glas.</p>
+                <p><strong>Elaboración:</strong> mezclamos todo sin harina, horneamos 35 minutos y decoramos con azúcar glas por encima.</p>
+            </div>
+
+        </section>
+    </main>
+
+    <footer class="footer-principal">
+        <p>&copy; 2026 Panadería Migas Amigas — Negocio Familiar de Frontera.</p>
+    </footer>
+
 </body>
 </html>
