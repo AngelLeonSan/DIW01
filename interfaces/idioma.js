@@ -100,12 +100,15 @@ const traduccionesPt = {
 };
 //Igualamos pequeñas diferencias para que pueda traducir sin complicacion
 const normalizarTexto = (texto) => texto
+    //Remplazamos espacios en blanco
     .replace(/\s+/g, " ")
+    //Eliminamos espacios antes de .
     .replace(/\s+([,.;:!?])/g, "$1")
     .trim();
 
 // Se basa en lo que esta en español para buscar su traducciion
 const mapaPt = new Map(
+    //Lo convertimos en array de pares, en este caso español y portugues, despues de normalizar el texo
     Object.entries(traduccionesPt).map(([original, traducido]) => [normalizarTexto(original), traducido])
 );
 //Guardamos los textos para recuperarlos 
@@ -115,11 +118,17 @@ const idiomaGuardado = "migas-amigas-idioma";
 
 //Recorremos la pagina y guardamos los textos a traducir
 const nodosTexto = [];
+//Declaramos un recorrido por la pagina para reemplazar el texto al idioma seleccionado
 const recorrido = document.createTreeWalker(document.documentElement, NodeFilter.SHOW_TEXT);
+//Buvle que recorre los nodos
 while (recorrido.nextNode()) {
+    //Obtenemos el nodo actual del recorrido   
     const nodo = recorrido.currentNode;
+    //Buscamos el elemento padre y comprobanos que no sea ni script ni stylo
     if (!nodo.parentElement.closest("script, style")) {
+        //Guardamos el texto originak
         textosOriginales.set(nodo, nodo.nodeValue);
+        //Añadimos el nodo de la lista
         nodosTexto.push(nodo);
     }
 }

@@ -57,7 +57,8 @@
                             <tbody>
                                 <tr>
                                     <td>Dirección</td>
-                                    <td>Balcón del Tajo. Embarcadero de Cedillo., Embarcadero de cedillo, 10513 Cedillo, Cáceres</td>
+                                    <!--id para enlazarlo con el mapa (aria-describedby) -->
+                                    <td id="direccion-mapa">Balcón del Tajo. Embarcadero de Cedillo., Embarcadero de cedillo, 10513 Cedillo, Cáceres</td>
                                 </tr>
                                 <tr>
                                     <td>Teléfono</td>
@@ -74,15 +75,25 @@
 
                     <!-- "ratio" hace que el mapa se adapte al ancho de la columna -->
                     <div class="ratio ratio-4x3">
+                        <!--title más descriptivo y aria-describedby apuntando a la dirección -->
                         <iframe
                             src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5564.957296803505!2d-7.538899666640303!3d39.6631931475511!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd17e36d0fc11453%3A0x8018b27da0668949!2sBalc%C3%B3n%20del%20Tajo.%20Embarcadero%20de%20Cedillo.!5e0!3m2!1ses!2ses!4v1790864142322!5m2!1ses!2ses"
                             style="border:0;"
                             allowfullscreen=""
                             loading="lazy"
                             referrerpolicy="strict-origin-when-cross-origin"
-                            title="Mapa de ubicación de Migas Amigas">
+                            title="Mapa de Google Maps con la ubicación de Migas Amigas en el Balcón del Tajo, Embarcadero de Cedillo (Cáceres)"
+                            aria-describedby="direccion-mapa">
                         </iframe>
                     </div>
+
+                    <!--alternativa al mapa incrustado -->
+                    <p class="mt-2">
+                        <a href="https://www.google.com/maps/search/?api=1&amp;query=Balc%C3%B3n+del+Tajo+Embarcadero+de+Cedillo"
+                           target="_blank" rel="noopener">
+                            Ver ubicación en Google Maps
+                        </a>
+                    </p>
                 </div>
 
             </div>
