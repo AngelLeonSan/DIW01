@@ -5,7 +5,17 @@ body {
     font-family: 'Cormorant Garamond', serif;
 }
 
-/* IMAGEN + FILTRO CLARO (BANNER) */
+/* =========================================
+   CABECERA Y BANNER (Ancho 920px + paddings = 960px)
+   ========================================= */
+.encabezado-principal {
+    width: 920px;
+    padding: 20px 20px 0 20px;
+    margin: 20px auto 0 auto;
+    box-sizing: content-box;
+    position: relative;
+}
+
 .banner-principal {
     position: relative;
     background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url('../imagenes/panaderia.jpg');
@@ -48,21 +58,21 @@ body {
     z-index: 3;
 }
 
-/* MENÚ DE NAVEGACIÓN Y DESPLEGABLE DE IDIOMA */
+/* MENÚ DE NAVEGACIÓN (Lista con hover) */
 .navegacion-principal {
     background-color: #d4a373;
-    padding: 12px;
-    width: 100%
+    padding: 0;
+    width: 100%;
+    box-sizing: border-box;
 }
 
 .contenedor-nav {
     display: flex;
     justify-content: center;
     align-items: center;
-    max-width: 1100px;
+    max-width: 920px;
     margin: 0 auto;
-    padding: 0 20px;
-    gap: 25px;
+    padding: 0;
 }
 
 .menu-paginas {
@@ -70,20 +80,30 @@ body {
     margin: 0;
     padding: 0;
     display: flex;
-    gap: 20px;
+    width: 100%;
+}
+
+.menu-paginas li {
+    flex: 1;
+    text-align: center;
 }
 
 .menu-paginas a {
+    display: block;
+    padding: 12px;
     color: #333333;
     text-decoration: none;
     font-weight: 600;
     font-size: 18px;
-    transition: opacity 0.2s;
+    transition: background-color 0.3s ease, color 0.3s ease;
 }
 
+/* Cambio de color de fondo al pasar el ratón por encima */
 .menu-paginas a:hover {
-    opacity: 0.8;
-    text-decoration: underline;
+    background-color: #b58455;
+    color: #FFFFFF;
+    text-decoration: none;
+    opacity: 1;
 }
 
 .selector-idioma {
@@ -114,37 +134,76 @@ body {
     color: #FFFFFF;
 }
 
-.contenido-principal {
-    max-width: 1100px;
-    margin: 40px auto;
-    padding: 0 20px;
+
+/* =========================================
+   CONTENEDOR PRINCIPAL Y 3 COLUMNAS
+   Ancho: 920px + padding 20px izq/der = 960px
+   ========================================= */
+.contenedor-principal {
+    max-width: 920px;
+    margin: 0 auto;
+    padding: 20px;
+    box-sizing: content-box;
+    display: flex;
+    align-items: flex-start;
+    background-color: #FAEDCD; /* O color blanco si tu diseño lo requiere */
 }
 
+/* Columna Izquierda: 220px */
+.columna-izquierda {
+    width: 220px;
+    flex-shrink: 0;
+}
+
+/* Columna Central: 480px + padding-left 20px */
+.columna-central {
+    width: 480px;
+    padding-left: 20px;
+    flex-shrink: 0;
+    box-sizing: border-box;
+}
+
+/* Columna Derecha: 180px + padding-left 20px */
+.columna-derecha {
+    width: 180px;
+    padding-left: 20px;
+    flex-shrink: 0;
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   PIE DE PÁGINA (960px de ancho exacto)
+   ========================================= */
 .footer-principal {
+    width: 960px;
+    margin: 0 auto;
     background-color: #1A1A1A;
     color: #FFFFFF;
     text-align: center;
     padding: 20px;
     font-size: 14px;
+    box-sizing: border-box;
 }
 
 
-/* ESTILOS RELATIVOS A LA SEPARACIÓN DE PRODUCTOS */
-
+/* =========================================
+   ESTILOS DE PRODUCTOS Y COMPONENTES
+   ========================================= */
 .producto {
     flex-wrap: wrap;
-    
     gap: 20px;
-    h2 {
-        width: 100%;
-        text-align: center;
-        margin-bottom: 20px;
-    }
-    h3 {
-        margin-top: 10px;
-        color: #000000;
-    }
+}
 
+.producto h2 {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.producto h3 {
+    margin-top: 10px;
+    color: #000000;
 }
 
 .producto img,
@@ -172,7 +231,6 @@ video {
 .tabla-secciones {
     width: 100%;
     border-collapse: collapse;
-    align-items: center;
     margin-top: 20px;
     border-color: #000000;
     font-size: 18px;
@@ -207,6 +265,45 @@ video {
 }
 
 
+/* =========================================
+   DISEÑO RESPONSIVE (MÓVIL / PANTALLAS PEQUEÑAS)
+   ========================================= */
+@media screen and (max-width: 980px) {
+    * {
+        box-sizing: border-box !important;
+    }
 
+    .encabezado-principal,
+    .contenedor-principal,
+    .footer-principal {
+        width: 100% !important;
+        max-width: 100% !important;
+        padding-left: 15px;
+        padding-right: 15px;
+        margin: 0;
+    }
 
+    /* El menú de navegación se coloca en columna para pantallas pequeñas */
+    .menu-paginas {
+        flex-direction: column;
+    }
 
+    .menu-paginas li {
+        width: 100%;
+        border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+    }
+
+    /* Las 3 columnas se apilan verticalmente ocupando todo el ancho */
+    .contenedor-principal {
+        flex-direction: column;
+    }
+
+    .columna-izquierda,
+    .columna-central,
+    .columna-derecha {
+        width: 100% !important;
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+        margin-bottom: 20px;
+    }
+}
