@@ -206,6 +206,282 @@ video {
     transition: transform 0.2s ease;
 }
 
+/* Estilos de la página Pastelería y Bollería.
+   Todos los selectores empiezan por .pagina-pasteleria para no afectar a otras páginas. */
+
+/* Colores de la página */
+.pagina-pasteleria {
+    --color-principal: #8b5a2b;
+    --color-secundario: #f6e8cc;
+    --color-resalte: #c97b2a;
+    --color-texto: #3b2a1a;
+    --color-fondo: #fffaf2;
+}
+
+/* Contenedor principal: 920px + 20px de padding a cada lado = 960px */
+.pagina-pasteleria {
+    box-sizing: content-box;
+    width: 920px;
+    margin: 0 auto;
+    padding: 20px 20px 0 20px;
+    background-color: var(--color-fondo);
+    border-left: 1px solid var(--color-principal);
+    border-right: 1px solid var(--color-principal);
+    color: var(--color-texto);
+}
+
+/* Clearfix para que el contenedor envuelva a las columnas flotantes */
+.pagina-pasteleria::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+/* Tres columnas con float: 220 + (480 + 20) + (180 + 20) = 920px */
+.pagina-pasteleria .columna-izquierda,
+.pagina-pasteleria .columna-central,
+.pagina-pasteleria .columna-derecha {
+    box-sizing: content-box;
+    float: left;
+}
+
+.pagina-pasteleria .columna-izquierda {
+    width: 220px;
+}
+
+.pagina-pasteleria .columna-central {
+    width: 480px;
+    padding-left: 20px;
+}
+
+.pagina-pasteleria .columna-derecha {
+    width: 180px;
+    padding-left: 20px;
+}
+
+/* Cajas de las columnas laterales */
+.pagina-pasteleria .caja {
+    margin-bottom: 20px;
+    padding: 12px;
+    background-color: var(--color-secundario);
+    border: 1px solid var(--color-principal);
+    border-radius: 6px;
+}
+
+.pagina-pasteleria .caja h2 {
+    margin: 0 0 10px 0;
+    padding-bottom: 6px;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 1.3rem;
+    color: var(--color-principal);
+    border-bottom: 2px solid var(--color-principal);
+}
+
+.pagina-pasteleria .caja p {
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+.pagina-pasteleria .caja-destacada {
+    background-color: var(--color-principal);
+    color: #ffffff;
+}
+
+.pagina-pasteleria .caja-destacada h2 {
+    color: #ffffff;
+    border-bottom-color: rgba(255, 255, 255, 0.5);
+}
+
+/* Menú de dulces: lista de enlaces cuyo fondo cambia al pasar el ratón */
+.pagina-pasteleria .menu-dulces {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.pagina-pasteleria .menu-dulces li {
+    border-bottom: 1px dotted var(--color-principal);
+}
+
+.pagina-pasteleria .menu-dulces li:last-child {
+    border-bottom: none;
+}
+
+.pagina-pasteleria .menu-dulces a {
+    display: block;
+    padding: 8px 10px;
+    color: var(--color-texto);
+    text-decoration: none;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.pagina-pasteleria .menu-dulces a:hover,
+.pagina-pasteleria .menu-dulces a:focus {
+    background-color: var(--color-resalte);
+    color: #ffffff;
+}
+
+/* Título e introducción de la columna central */
+.pagina-pasteleria .columna-central > h2 {
+    margin: 0 0 8px 0;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: var(--color-principal);
+}
+
+.pagina-pasteleria .intro {
+    margin: 0 0 20px 0;
+    font-style: italic;
+    line-height: 1.5;
+}
+
+/* Tarjetas de los dulces en rejilla de dos columnas */
+.pagina-pasteleria .lista-dulces {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.pagina-pasteleria .dulce {
+    overflow: hidden;
+    background-color: #ffffff;
+    border: 1px solid var(--color-principal);
+    border-radius: 6px;
+    scroll-margin-top: 20px;
+    transition: box-shadow 0.3s, transform 0.3s;
+}
+
+.pagina-pasteleria .dulce:hover {
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    transform: translateY(-3px);
+}
+
+/* Resalta el dulce elegido en el menú */
+.pagina-pasteleria .dulce:target {
+    outline: 3px solid var(--color-resalte);
+}
+
+.pagina-pasteleria .dulce img {
+    display: block;
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-bottom: 3px solid var(--color-resalte);
+}
+
+.pagina-pasteleria .dulce h3 {
+    margin: 10px 12px 6px 12px;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--color-principal);
+}
+
+.pagina-pasteleria .dulce p {
+    margin: 0 12px 10px 12px;
+    font-size: 0.9rem;
+    line-height: 1.4;
+}
+
+.pagina-pasteleria .dulce strong {
+    color: var(--color-principal);
+}
+
+/* Columna derecha */
+.pagina-pasteleria .lista-alergenos {
+    margin: 0;
+    padding-left: 18px;
+    font-size: 0.9rem;
+}
+
+.pagina-pasteleria .columna-derecha a {
+    color: var(--color-principal);
+    font-weight: bold;
+}
+
+/* RESPONSIVE - Tablet: la columna derecha baja al final */
+@media (max-width: 999px) {
+
+    .pagina-pasteleria {
+        width: auto;
+        padding: 20px 15px 0 15px;
+        border: none;
+    }
+
+    .pagina-pasteleria .columna-izquierda,
+    .pagina-pasteleria .columna-central {
+        box-sizing: border-box;
+    }
+
+    .pagina-pasteleria .columna-izquierda {
+        width: 28%;
+    }
+
+    .pagina-pasteleria .columna-central {
+        width: 72%;
+    }
+
+    .pagina-pasteleria .columna-derecha {
+        float: none;
+        clear: both;
+        width: auto;
+        padding-left: 0;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+        margin-bottom: 20px;
+    }
+
+    .pagina-pasteleria .columna-derecha .caja {
+        margin-bottom: 0;
+    }
+}
+
+/* RESPONSIVE - Móvil: todo en una sola columna */
+@media (max-width: 599px) {
+
+    .pagina-pasteleria .columna-izquierda,
+    .pagina-pasteleria .columna-central {
+        float: none;
+        width: auto;
+        padding-left: 0;
+    }
+
+    .pagina-pasteleria .menu-dulces {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+    }
+
+    .pagina-pasteleria .menu-dulces li,
+    .pagina-pasteleria .menu-dulces li:last-child {
+        border: 1px solid var(--color-principal);
+        border-radius: 4px;
+    }
+
+    .pagina-pasteleria .menu-dulces a {
+        padding: 6px 10px;
+        font-size: 0.9rem;
+    }
+
+    .pagina-pasteleria .columna-central > h2 {
+        font-size: 1.8rem;
+    }
+
+    .pagina-pasteleria .lista-dulces {
+        grid-template-columns: 1fr;
+    }
+
+    .pagina-pasteleria .dulce img {
+        height: 200px;
+    }
+
+    .pagina-pasteleria .columna-derecha {
+        grid-template-columns: 1fr;
+    }
+}
 
 
 
