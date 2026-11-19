@@ -860,16 +860,6 @@ video {
   }
 }
 
-/* -----------------------------------------------------
-   11. RESPONSIVE PARA MÓVILES
-   ----------------------------------------------------- */
-
-/*
-   Hasta 600px:
-   - Las tres columnas se colocan verticalmente.
-   - El contenido ocupa todo el ancho disponible.
-   - Las imágenes y el vídeo se adaptan.
-*/
 
 @media screen and (max-width: 600px) {
   /* Contenedor principal */
@@ -1635,5 +1625,264 @@ mi-footer {
 
   mi-footer {
     width: 100%;
+  }
+}
+
+
+
+
+/* PÁGINA PANADERÍA */
+
+.pagina-panaderia,
+.pagina-panaderia * {
+  box-sizing: border-box;
+}
+
+.pagina-panaderia {
+  display: grid;
+  grid-template-columns: 220px minmax(0, 500px) 200px;
+  align-items: start;
+  width: 960px;
+  max-width: 100%;
+  margin: 20px auto;
+  padding: 17px;
+  background-color: #ffffff;
+  border: 3px solid #3e9722;
+  border-radius: 14px;
+}
+
+.pagina-panaderia .columna-izquierda,
+.pagina-panaderia .columna-central,
+.pagina-panaderia .columna-derecha {
+  width: 100%;
+  min-width: 0;
+}
+
+.pagina-panaderia .columna-central,
+.pagina-panaderia .columna-derecha {
+  padding-left: 20px;
+}
+
+/* Cajas laterales */
+.pagina-panaderia .caja-panaderia {
+  margin-bottom: 20px;
+  padding: 12px;
+  background-color: #ffffff;
+  border: 1px solid #3e9722;
+  border-radius: 5px;
+}
+
+.pagina-panaderia .caja-panaderia h2 {
+  margin: 0 0 12px;
+  padding: 9px 5px;
+  background-color: #3c74e6;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  font-weight: normal;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.pagina-panaderia .caja-panaderia p {
+  margin: 0 0 8px;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.pagina-panaderia .caja-panaderia p:last-child {
+  margin-bottom: 0;
+}
+
+/* Menú de panes */
+.pagina-panaderia .menu-productos {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.pagina-panaderia .menu-productos li {
+  border-bottom: 1px dotted #cccccc;
+}
+
+.pagina-panaderia .menu-productos li:last-child {
+  border-bottom: 0;
+}
+
+.pagina-panaderia .menu-productos a {
+  display: block;
+  padding: 8px;
+  color: #333333;
+  text-decoration: none;
+  font-size: 15px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.pagina-panaderia .menu-productos a:hover,
+.pagina-panaderia .menu-productos a:focus-visible {
+  background-color: #3e9722;
+  color: #ffffff;
+}
+
+/* Título e introducción */
+.pagina-panaderia .titulo-pagina h1 {
+  margin: 0 0 15px;
+  padding: 10px;
+  background-color: #3c74e6;
+  color: #ffffff;
+  font-size: 24px;
+  text-align: center;
+}
+
+.pagina-panaderia .titulo-pagina p {
+  margin: 0 0 20px;
+  font-size: 17px;
+  line-height: 1.5;
+  text-align: justify;
+}
+
+/* Tarjetas de pan */
+.pagina-panaderia .lista-panes {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.pagina-panaderia .producto-pan {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow: hidden;
+  background-color: #ffffff;
+  border: 1px solid #3e9722;
+  border-radius: 5px;
+  scroll-margin-top: 20px;
+  transition: box-shadow 0.3s;
+}
+
+.pagina-panaderia .producto-pan:hover {
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.pagina-panaderia .producto-pan:target {
+  outline: 3px solid #e58c24;
+}
+
+.pagina-panaderia .producto-pan img {
+  display: block;
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-bottom: 3px solid #cae646;
+}
+
+.pagina-panaderia .contenido-pan {
+  flex-grow: 1;
+  padding: 12px;
+}
+
+.pagina-panaderia .producto-pan h3 {
+  margin: 0 0 12px;
+  padding-bottom: 8px;
+  color: #3e9722;
+  font-size: 21px;
+  border-bottom: 2px solid #cae646;
+}
+
+.pagina-panaderia .producto-pan p {
+  margin: 0 0 10px;
+  font-size: 15px;
+  line-height: 1.4;
+  text-align: justify;
+}
+
+.pagina-panaderia .producto-pan strong {
+  color: #3e9722;
+}
+
+/* Tablet */
+@media screen and (max-width: 1000px) {
+  .pagina-panaderia {
+    width: 95%;
+    padding: 15px;
+    grid-template-columns: 28% minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  .pagina-panaderia .columna-central {
+    padding-left: 0;
+  }
+
+  .pagina-panaderia .columna-derecha {
+    display: grid;
+    grid-column: 1 / -1;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    padding-left: 0;
+  }
+
+  .pagina-panaderia .columna-derecha .caja-panaderia {
+    margin-bottom: 0;
+  }
+}
+
+/* Móvil */
+@media screen and (max-width: 600px) {
+  .pagina-panaderia {
+    width: 100%;
+    margin: 10px auto;
+    padding: 12px;
+    border-left: none;
+    border-right: none;
+    border-radius: 0;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 15px;
+  }
+
+  .pagina-panaderia .columna-izquierda,
+  .pagina-panaderia .columna-central,
+  .pagina-panaderia .columna-derecha {
+    grid-column: 1;
+    padding-left: 0;
+  }
+
+  .pagina-panaderia .columna-izquierda { order: 1; }
+  .pagina-panaderia .columna-central   { order: 2; }
+
+  .pagina-panaderia .columna-derecha {
+    order: 3;
+    grid-template-columns: 1fr;
+  }
+
+  .pagina-panaderia .menu-productos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .pagina-panaderia .menu-productos li {
+    border: 1px solid #3e9722;
+    border-radius: 4px;
+  }
+
+  .pagina-panaderia .menu-productos a {
+    padding: 7px;
+  }
+
+  .pagina-panaderia .titulo-pagina h1 {
+    font-size: 22px;
+  }
+
+  .pagina-panaderia .lista-panes {
+    grid-template-columns: 1fr;
+  }
+
+  .pagina-panaderia .producto-pan img {
+    height: 200px;
+  }
+
+  .pagina-panaderia .producto-pan p {
+    font-size: 16px;
   }
 }
