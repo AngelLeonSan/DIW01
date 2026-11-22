@@ -63,6 +63,10 @@ const traduccionesPt = {
     "mezclamos todo sin harina, horneamos 35 minutos y decoramos con azúcar glas por encima.": "misturamos tudo sem farinha, levamos ao forno durante 35 minutos e decoramos com açúcar em pó.",
 
     // Traducciones de la sección de empanadas.
+    "Productos": "Produtos",
+    "Web de interés": "Sites de interesse",
+    "Descubre nuestras recetas tradicionales elaboradas con ingredientes frescos.": "Descubra as nossas receitas tradicionais, preparadas com ingredientes frescos.",
+    "Las empanadas son una elaboración tradicional que permite combinar diferentes ingredientes y rellenos.": "As empadas são uma preparação tradicional que permite combinar diferentes ingredientes e recheios.",
     "Descubre nuestra deliciosa seleccion de empanadas hechas con ingredientes frescos y recetas tradicionales": "Descubra as nossas deliciosas empadas, feitas com ingredientes frescos e receitas tradicionais.",
     "Masa de Empanada": "Massa para empadas",
     "Masa de empanada": "Massa para empadas",
