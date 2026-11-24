@@ -1631,7 +1631,8 @@ mi-footer {
 
 
 
-/* PÁGINA PANADERÍA */
+
+/* PÁGINA PANADERÍA (con Bootstrap) */
 
 .pagina-panaderia,
 .pagina-panaderia * {
@@ -1639,49 +1640,22 @@ mi-footer {
 }
 
 .pagina-panaderia {
-  display: grid;
-  grid-template-columns: 220px minmax(0, 500px) 200px;
-  align-items: start;
-  width: 960px;
-  max-width: 100%;
-  margin: 20px auto;
-  padding: 17px;
-  background-color: #ffffff;
-  border: 3px solid #3e9722;
-  border-radius: 14px;
-}
-
-.pagina-panaderia .columna-izquierda,
-.pagina-panaderia .columna-central,
-.pagina-panaderia .columna-derecha {
-  width: 100%;
-  min-width: 0;
-}
-
-.pagina-panaderia .columna-central,
-.pagina-panaderia .columna-derecha {
-  padding-left: 20px;
+  max-width: 960px;
+  border-color: #3e9722 !important;
 }
 
 /* Cajas laterales */
 .pagina-panaderia .caja-panaderia {
-  margin-bottom: 20px;
-  padding: 12px;
-  background-color: #ffffff;
-  border: 1px solid #3e9722;
-  border-radius: 5px;
+  border-color: #3e9722 !important;
 }
 
 .pagina-panaderia .caja-panaderia h2 {
   margin: 0 0 12px;
   padding: 9px 5px;
   background-color: #3c74e6;
-  color: #ffffff;
   font-family: Arial, sans-serif;
   font-size: 13px;
   font-weight: normal;
-  text-align: center;
-  text-transform: uppercase;
 }
 
 .pagina-panaderia .caja-panaderia p {
@@ -1695,25 +1669,12 @@ mi-footer {
 }
 
 /* Menú de panes */
-.pagina-panaderia .menu-productos {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-
 .pagina-panaderia .menu-productos li {
   border-bottom: 1px dotted #cccccc;
 }
 
-.pagina-panaderia .menu-productos li:last-child {
-  border-bottom: 0;
-}
-
 .pagina-panaderia .menu-productos a {
-  display: block;
-  padding: 8px;
   color: #333333;
-  text-decoration: none;
   font-size: 15px;
   transition: background-color 0.3s, color 0.3s;
 }
@@ -1726,12 +1687,8 @@ mi-footer {
 
 /* Título e introducción */
 .pagina-panaderia .titulo-pagina h1 {
-  margin: 0 0 15px;
-  padding: 10px;
   background-color: #3c74e6;
-  color: #ffffff;
   font-size: 24px;
-  text-align: center;
 }
 
 .pagina-panaderia .titulo-pagina p {
@@ -1743,21 +1700,17 @@ mi-footer {
 
 /* Tarjetas de pan */
 .pagina-panaderia .lista-panes {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 15px;
   margin-bottom: 20px;
 }
 
-.pagina-panaderia .producto-pan {
-  display: flex;
-  flex-direction: column;
-  min-width: 0;
-  overflow: hidden;
-  background-color: #ffffff;
-  border: 1px solid #3e9722;
-  border-radius: 5px;
+.pagina-panaderia .lista-panes > article {
   scroll-margin-top: 20px;
+}
+
+.pagina-panaderia .producto-pan {
+  overflow: hidden;
+  border-color: #3e9722;
+  border-radius: 5px;
   transition: box-shadow 0.3s;
 }
 
@@ -1765,20 +1718,17 @@ mi-footer {
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
 }
 
-.pagina-panaderia .producto-pan:target {
+.pagina-panaderia .lista-panes > article:target .producto-pan {
   outline: 3px solid #e58c24;
 }
 
 .pagina-panaderia .producto-pan img {
-  display: block;
-  width: 100%;
   height: 150px;
   object-fit: cover;
   border-bottom: 3px solid #cae646;
 }
 
 .pagina-panaderia .contenido-pan {
-  flex-grow: 1;
   padding: 12px;
 }
 
@@ -1801,67 +1751,17 @@ mi-footer {
   color: #3e9722;
 }
 
-/* Tablet */
-@media screen and (max-width: 1000px) {
-  .pagina-panaderia {
-    width: 95%;
-    padding: 15px;
-    grid-template-columns: 28% minmax(0, 1fr);
-    gap: 20px;
-  }
-
-  .pagina-panaderia .columna-central {
-    padding-left: 0;
-  }
-
-  .pagina-panaderia .columna-derecha {
-    display: grid;
-    grid-column: 1 / -1;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 20px;
-    padding-left: 0;
-  }
-
-  .pagina-panaderia .columna-derecha .caja-panaderia {
-    margin-bottom: 0;
-  }
-}
-
-/* Móvil */
-@media screen and (max-width: 600px) {
-  .pagina-panaderia {
-    width: 100%;
-    margin: 10px auto;
-    padding: 12px;
-    border-left: none;
-    border-right: none;
-    border-radius: 0;
-    grid-template-columns: minmax(0, 1fr);
-    gap: 15px;
-  }
-
-  .pagina-panaderia .columna-izquierda,
-  .pagina-panaderia .columna-central,
-  .pagina-panaderia .columna-derecha {
-    grid-column: 1;
-    padding-left: 0;
-  }
-
-  .pagina-panaderia .columna-izquierda { order: 1; }
-  .pagina-panaderia .columna-central   { order: 2; }
-
-  .pagina-panaderia .columna-derecha {
-    order: 3;
-    grid-template-columns: 1fr;
-  }
-
+/* Dispositivos Móviles */
+@media screen and (max-width: 575.98px) {
   .pagina-panaderia .menu-productos {
     display: flex;
+    flex-direction: row;
     flex-wrap: wrap;
     gap: 6px;
   }
 
-  .pagina-panaderia .menu-productos li {
+  .pagina-panaderia .menu-productos li,
+  .pagina-panaderia .menu-productos li:last-child {
     border: 1px solid #3e9722;
     border-radius: 4px;
   }
@@ -1872,10 +1772,6 @@ mi-footer {
 
   .pagina-panaderia .titulo-pagina h1 {
     font-size: 22px;
-  }
-
-  .pagina-panaderia .lista-panes {
-    grid-template-columns: 1fr;
   }
 
   .pagina-panaderia .producto-pan img {
