@@ -1,137 +1,235 @@
 <!doctype html>
 <html lang="es">
-  <head>
-    <meta charset="UTF-8" />
-    <title>Migas Amigas - Panadería Artesanal</title>
 
-    <script src="./interfaces/topbar.js" defer></script>
-    <script src="./interfaces/footer.js" defer></script>
-    <script src="./interfaces/idioma.js" defer></script>
+<head>
+  <meta charset="UTF-8" />
+  <title>Migas Amigas - Panadería Artesanal</title>
 
-    <!-- Definimos que se adapte a móviles 
+  <script src="./interfaces/topbar.js" defer></script>
+  <script src="./interfaces/footer.js" defer></script>
+  <script src="./interfaces/idioma.js" defer></script>
+
+  <!-- Definimos que se adapte a móviles 
         Esto signfica que se adapta al ancho de la pantalla  
     -->
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <!-- Fuentes de letras sacadas de Google Fonts -->
-    <link
-      rel="stylesheet"
-      type="text/css"
-      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&amp;display=swap"
-    />
-    <link rel="stylesheet" href="css/estilos.css" />
-  </head>
+  <!-- Fuentes de letras sacadas de Google Fonts -->
+  <link rel="stylesheet" type="text/css"
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&amp;display=swap" />
 
-  <body>
-    <header class="encabezado-principal">
-      <mi-topbar></mi-topbar>
-    </header>
+  <!-- BOOTSTRAP -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
 
-    <main class="pagina-inicio">
-      <!-- Añadimos nueva seccion para adaptarnos a lo pedido en la actividad de la UT4 -->
-      <aside class="columna-izquierda">
-        <div class="caja-inicio">
-          <h2>Nuestras secciones</h2>
+</head>
 
-          <!-- Hiperenlaces a las otras paginas -->
-          <ul class="menu-secciones">
-            <li>
-              <a href="panaderia.html">Panadería</a>
-            </li>
+<!-- 
+    bg-ligh -> Lo que hace es asignarle un color claro generalmente grisc claro
+    text-dark -> Asignarle el color negro al texto 
+    min-vh-100 -> Que el elemento tenga como minimo el 100% del alto de la ventna
+    d-flex -> Convierte en contenedor flex - box 
+    flex-column -> Definimos que se organizen en columnas
 
-            <li>
-              <a href="pasteleria-bolleria.html"> Pastelería y Bollería </a>
-            </li>
+  -->
 
-            <li>
-              <a href="empanadas.html">Empanadas</a>
-            </li>
-          </ul>
+<body class="bg-light text-dark min-vh-100 d-flex flex-column" style="font-family:'Cormorant Garamond', serif;">
+  <header class="container-fluid p-0">
+    <mi-topbar></mi-topbar>
+  </header>
+
+  <!-- Pagina inicio
+    container -> Crea un contenedor
+    py -> Controla el espacio interior del contenedor
+    flex-grow-1 -> Le permite expandirse para ocupar el espacio libre
+    row -> Creamos una fila para organizar la informacion
+    g-4" ->
+    -->
+  <main class="container py-4 flex-grow-1">
+    <div class="row g-4">
+      <!-- Añadimos Boostrap donde ->
+        col-12 -> Cuando la columna lo ocupa todo que ocupe el ancho total disponible
+        col-lg-3 -> Si la pantalla es lg la columna ocupe el 25% del ancho 
+      -->
+      <aside class="col-12 col-lg-3 d-grid gap-3">
+        <!-- 
+          Lo que hacemos con el header es crear la cabecera de la tarjeta separando 
+          el encabezado del contenido
+          Ademas añadimos un div con la etiqueta de cuerpo de tarjeta
+          A los titulos le añadimos la propuedad -card-title y a los p card-text
+          shadow-sm -> aplica sombra pequeña y suave  
+          bg-sucess -> Color de aprobado o correcto generalmente verde
+          text-white -> texto blanco
+          fw-bold -> grosor
+          -->
+        <div class="card shadow-sm">
+          <div class="card-header bg-success text-white fw-bold">Nuestras secciones</div>
+          <div class="card-body p-0">
+
+            <!-- Hiperenlaces a las otras paginas -->
+            <!--
+            list-group -> Crea un grupo elemento en forma de lista 
+            list-group-item-action -> Convierte cada elemtno en un elemento interactivo
+            list-group-flush -> Elimina bordes exteriores
+            list-group-item -> Elemento de la lista
+            -->
+            <ul class="list-group list-group-flush">
+              <li class="list-group-item p-0">
+                <a class="list-group-item list-group-item-action link-dark" href="panaderia.html">Panadería</a>
+              </li>
+
+              <li class="list-group-item p-0">
+                <a class="list-group-item list-group-item-action link-dark" href="pasteleria-bolleria.html">Pastelería y
+                  Bollería</a>
+              </li>
+
+              <li class="list-group-item p-0">
+                <a class="list-group-item list-group-item-action link-dark" href="empanadas.html">Empanadas</a>
+              </li>
+            </ul>
+          </div>
         </div>
 
-        <!-- AÑadimos otra caja para informacion-->
-        <div class="caja-inicio">
-          <h2>Productos artesanales</h2>
-
-          <p>
-            Elaboramos nuestros productos diariamente utilizando ingredientes
-            frescos y técnicas tradicionales.
-          </p>
+        <div class="card shadow-sm">
+          <div class="card-header bg-primary text-white fw-bold">Productos artesanales</div>
+          <div class="card-body">
+            <p class="card-text">
+              Elaboramos nuestros productos diariamente utilizando ingredientes
+              frescos y técnicas tradicionales.
+            </p>
+          </div>
         </div>
       </aside>
 
-      <section class="columna-central">
-        <div>
-          <h1>Bienvenidos a Migas Amigas</h1>
-          <p>
-            En nuestra panadería artesanal, nos dedicamos a crear productos de
-            panadería de alta calidad utilizando ingredientes frescos y
-            técnicas tradicionales. Desde panes crujientes hasta bollería
-            deliciosa, cada producto es elaborado con cuidado y pasión para
-            ofrecerte una experiencia única.
-          </p>
-        </div>
-        <!-- Añadimos un atributo propio para el video-->
-        <div class="video-inicio">
-          <video controls>
-            <source
-              src="imagenes/animacion/animacion-pan.mp4"
-              type="video/mp4"
-            />
-            Tu navegador no puede reproducir este vídeo.
-          </video>
-        </div>
-        <!-- Modificamos para poder darle forma con el css -->
-        <div class="accesos-productos">
-          <h2>Descubre nuestros productos</h2>
+      <section class="columna-central col-12 col-lg-6">
+        <div class="card shadow-sm">
+          <!-- 
+          Lo que hacemos con el header es crear la cabecera de la tarjeta separando 
+          el encabezado del contenido
+          Ademas añadimos un div con la etiqueta de cuerpo de tarjeta
+          A los titulos le añadimos la propuedad -card-title y a los p card-text
+          bg-sucess -> Color de aprobado o correcto generalmente verde
+          text-white -> texto blanco
+          
+          -->
+          <div class="card-header bg-success text-white fw-bold">
+            <div>
+              <!-- display-5 Aplicamos tamaño grande 
+                fw-normal -> Grosor natural  -->
+              <h1 class="card-title display-5 fw-bold">Bienvenidos a Migas Amigas</h1>
+              <p class="card-text fw-normal">
+                En nuestra panadería artesanal, nos dedicamos a crear productos de
+                panadería de alta calidad utilizando ingredientes frescos y
+                técnicas tradicionales. Desde panes crujientes hasta bollería
+                deliciosa, cada producto es elaborado con cuidado y pasión para
+                ofrecerte una experiencia única.
+              </p>
+            </div>
+          </div>
+          <div class="card-body">
+            <!-- Añadimos los atributos para el video
+              Ratio -> Le decimos que mantenga una relacion fija entre alto y ancho
+              ratio-16x9 -> Establece la proporcion
+            -->
+            <div class="ratio ratio-16x9">
+              <video controls>
+                <source src="imagenes/animacion/animacion-pan.mp4" type="video/mp4" />
+                Tu navegador no puede reproducir este vídeo.
+              </video>
+            </div>
+            <!-- Asignamos que es una tarjeta con sombra pequeña y que el titulo tenga margen inferior 
+              bg/border -warning -> Color amarillo en este caso debido a que se descibe como color para emergencias 
+            -->
+            <div class="card shadow-sm border-warning mt-4">
+              <div class="card-header bg-warning text-dark fw-bold">
+                <h2 class="card-title mb-0">Descubre nuestros productos</h2>
+              </div>
+              <div class="card-body">
+                <!--
+            Definimos que es una fila, que en movil es una y que 3 por fila desde pantallas pequeñas
+            -->
+                <div class="row row-cols-1 row-cols-sm-3 g-3">
+                  <!-- 
+              card -> Diseño base de card
+              h-100 -> Altura al 100%
+              text-center -> texto centrado
+              text-decoration-none -> Quitamos el subrayado
+              text-body -> Asignamos al texto el color principal de la pagina
+              border-succes -> color verde generalmente asociado al aprobado o permitido
+              
+              IMAGEN ->
+              card-img-top -> Coloca la imagen en el borde superior ajustandola al ancho 
+              img-fluid -> Hace que sea responsive apra qe no rompa en pantallas pequeñas
+              -->
+                  <a href="panaderia.html" class="card h-100 border-success text-center text-decoration-none text-body">
+                    <img class="card-img-top img-fluid" src="imagenes/buttoms/pan.png" alt="Pan" />
+                    <!--
+                card-body
+                d-block -> Hacemos que icupe todo el ancho disponible y fuerce un salto de linea arriba y abajo
+                fw-semibold -> fw -> font-weight es decir el grosor de fuente lo ponemos en seminegrita
+                -->
+                    <span class="card-body d-block fw-semibold">Ver panes</span>
+                  </a>
 
-          <div class="lista-accesos">
-            <a href="panaderia.html" class="boton-seccion">
-              <img src="imagenes/buttoms/pan.png" alt="Pan" />
+                  <a href="pasteleria-bolleria.html"
+                    class="card h-100 border-success text-center text-decoration-none text-body">
+                    <img class="card-img-top img-fluid" src="imagenes/buttoms/bolleria.png" alt="Bollería" />
 
-              <span>Ver panes</span>
-            </a>
+                    <span class="card-body d-block fw-semibold">Ver dulces</span>
+                  </a>
 
-            <a href="pasteleria-bolleria.html" class="boton-seccion">
-              <img src="imagenes/buttoms/bolleria.png" alt="Bollería" />
+                  <a href="empanadas.html" class="card h-100 border-success text-center text-decoration-none text-body">
+                    <img class="card-img-top img-fluid" src="imagenes/buttoms/empanada.png" alt="Empanadas" />
 
-              <span>Ver dulces</span>
-            </a>
-
-            <a href="empanadas.html" class="boton-seccion">
-              <img src="imagenes/buttoms/empanada.png" alt="Empanadas" />
-
-              <span>Ver empanadas</span>
-            </a>
+                    <span class="card-body d-block fw-semibold">Ver empanadas</span>
+                  </a>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>
 
-      <aside class="columna-derecha">
-        <div class="caja-inicio">
-          <h2>¿Por qué elegirnos?</h2>
+      <aside class="col-12 col-lg-3 d-grid gap-3">
+        <!-- 
+          Lo que hacemos con el header es crear la cabecera de la tarjeta separando 
+          el encabezado del contenido
+          Ademas añadimos un div con la etiqueta de cuerpo de tarjeta
+          A los titulos le añadimos la propuedad -card-title y a los p card-text
+          shadow-sm -> aplica sombra pequeña y suave  
+          bg-sucess -> Color de aprobado o correcto generalmente verde
+          text-white -> texto blanco
+          fw-bold -> grosor
+          -->
+        <div class="card shadow-sm">
+          <div class="card-header bg-success text-white fw-bold">¿Por qué elegirnos?</div>
+          <div class="card-body">
+            <p class="card-text">
+              Apostamos por la elaboración artesanal, los ingredientes de calidad
+              y el sabor de los productos recién hechos.
+            </p>
+          </div>
 
-          <p>
-            Apostamos por la elaboración artesanal, los ingredientes de calidad
-            y el sabor de los productos recién hechos.
-          </p>
         </div>
-
-        <div class="caja-inicio">
-          <h2>Elaboración diaria</h2>
-
-          <p>
-            Cada día preparamos nuestros productos para ofrecerte la mejor
-            calidad.
-          </p>
+        <div class="card shadow-sm">
+          <div class="card-header bg-primary text-white fw-bold">Elaboración diaria</div>
+          <div class="card-body">
+            <p class="card-text">
+              Cada día preparamos nuestros productos para ofrecerte la mejor
+              calidad.
+            </p>
+          </div>
         </div>
       </aside>
-    </main>
+    </div>
+  </main>
 
-    <!-- PIE DE PÁGINA -->
-    <footer class="pie-pagina">
-      <!-- Elemento generado por footer.js -->
-      <mi-footer></mi-footer>
-    </footer>
-  </body>
+  <!-- PIE DE PÁGINA 
+    mt-auto -> margens uperior automatico
+  -->
+  <footer class="mt-auto">
+    <!-- Elemento generado por footer.js -->
+    <mi-footer></mi-footer>
+  </footer>
+</body>
+
 </html>

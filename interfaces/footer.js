@@ -3,8 +3,8 @@ class footer extends HTMLElement {
     connectedCallback() { 
         //Insertamos el contenido HTML
         this.innerHTML = `
-        <footer class="footer-principal">
-            <p>&copy; 2026 Panadería Migas Amigas — Negocio Familiar de Frontera.</p>
+        <footer class="bg-success text-white text-center p-3">
+            <p class="mb-0">&copy; 2026 Panadería Migas Amigas — Negocio Familiar de Frontera.</p>
         </footer>
         `;
     }

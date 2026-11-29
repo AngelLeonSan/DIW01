@@ -1,165 +1,273 @@
 <!doctype html>
 <html lang="es">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Empanadas - Migas Amigas</title>
 
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&amp;display=swap"
-    />
-    <link rel="stylesheet" href="css/estilos.css" />
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Empanadas - Migas Amigas</title>
 
-    <script src="./interfaces/topbar.js" defer></script>
-    <script src="./interfaces/footer.js" defer></script>
-    <script src="./interfaces/idioma.js" defer></script>
-  </head>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&amp;display=swap"
+    rel="stylesheet"
+  />
 
-  <body class="pagina-empanadas-body">
-    <header class="encabezado-principal">
-      <mi-topbar></mi-topbar>
-    </header>
+  <!-- BOOTSTRAP -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
 
-    <main class="contenido-principal pagina-empanadas">
-      <aside class="columna-izquierda">
-        <div class="caja-empanadas">
-          <h2>Productos</h2>
-          <ul class="menu-productos">
-            <li><a href="#masa">Masa de empanada</a></li>
-            <li><a href="#atun">Empanada de atún</a></li>
-            <li><a href="#carne">Empanada de carne</a></li>
-            <li><a href="#pollo">Empanada de pollo</a></li>
-            <li><a href="#espinacas">Empanada de espinacas</a></li>
-          </ul>
+  <script src="./interfaces/topbar.js" defer></script>
+  <script src="./interfaces/footer.js" defer></script>
+  <script src="./interfaces/idioma.js" defer></script>
+</head>
+<!-- 
+    bg-ligh -> Lo que hace es asignarle un color claro generalmente grisc claro
+    text-dark -> Asignarle el color negro al texto 
+    min-vh-100 -> Que el elemento tenga como minimo el 100% del alto de la ventna
+    d-flex -> Convierte en contenedor flex - box 
+    flex-column -> Definimos que se organizen en columnas
+
+  -->
+
+<body class="bg-light text-dark min-vh-100 d-flex flex-column" style="font-family:'Cormorant Garamond', serif;">
+  <header class="container-fluid p-0">
+    <mi-topbar></mi-topbar>
+  </header>
+
+  <!-- 
+    container -> Crea un contenedor
+    py -> Controla el espacio interior del contenedor
+    flex-grow-1 -> Le permite expandirse para ocupar el espacio libre
+    -->
+  <main class="container py-4 flex-grow-1">
+    <div class="row g-4">
+      <!-- COLUMNA IZQUIERDA
+      Añadimos Boostrap donde ->
+        d-grid -> Organiza los elementos como en cuadriculas
+        gap-3 -> Estable la separacion entre los elementos 
+        col-12 -> Cuando la columna lo ocupa todo que ocupe el ancho total disponible
+        col-lg-3 -> Si la pantalla es lg la columna ocupe el 25% del ancho 
+      -->
+      <aside class="d-grid gap-3 col-12 col-lg-3">
+        <!-- 
+          Lo que hacemos con el header es crear la cabecera de la tarjeta separando 
+          el encabezado del contenido
+          Ademas añadimos un div con la etiqueta de cuerpo de tarjeta
+          A los titulos le añadimos la propuedad -card-title y a los p card-text
+          shadow-sm -> aplica sombra pequeña y suave  
+          bg-sucess -> Color de aprobado o correcto generalmente verde
+          text-white -> texto blanco
+          fw-bold -> grosor
+          -->
+        <div class="card shadow-sm">
+          <div class="card-header bg-success text-white fw-bold">Productos</div>
+          <div class="card-body p-0">
+            <!-- Hiperenlaces a las otras paginas -->
+            <!--
+            list-group -> Crea un grupo elemento en forma de lista 
+            list-group-item-action -> Convierte cada elemtno en un elemento interactivo
+            list-group-flush -> Elimina bordes exteriores
+            list-group-item -> Elemento de la lista
+            -->
+            <ul class="list-group list-group-flush">
+              <li class="list-group-item p-0"><a class="list-group-item list-group-item-action link-dark" href="#masa">Masa de
+                  empanada</a></li>
+              <li class="list-group-item p-0"><a class="list-group-item list-group-item-action link-dark" href="#atun">Empanada
+                  de atún</a></li>
+              <li class="list-group-item p-0"><a class="list-group-item list-group-item-action link-dark" href="#carne">Empanada
+                  de carne</a></li>
+              <li class="list-group-item p-0"><a class="list-group-item list-group-item-action link-dark" href="#pollo">Empanada
+                  de pollo</a></li>
+              <li class="list-group-item p-0"><a class="list-group-item list-group-item-action link-dark"
+                  href="#espinacas">Empanada de espinacas</a></li>
+            </ul>
+          </div>
         </div>
 
-        <div class="caja-empanadas">
-          <h2>Información</h2>
-          <p>Descubre nuestras recetas tradicionales elaboradas con ingredientes frescos.</p>
+        <div class="card shadow-sm">
+          <div class="card-header bg-primary text-white fw-bold">Información</div>
+          <div class="card-body">
+            <p class="card-text text-secondary">Descubre nuestras recetas tradicionales elaboradas con ingredientes frescos.</p>
+          </div>
         </div>
       </aside>
-
-      <section class="columna-central">
-        <header class="titulo-pagina">
-          <h1>Empanadas</h1>
-          <p>
+    <!-- COLUIMNA CENTRAL -->
+      <section class="col-12 col-lg-6">
+        <!-- Margen inferior 
+              display-5 Aplicamos tamaño grande 
+              fw-bold -> Grosor para que se vea en negrita
+              lead -> destaca un parrafo
+        -->
+        <header class="bg-primary text-white rounded p-3 mb-4 shadow-sm">
+          <h1 class="display-5 fw-bold">Empanadas</h1>
+          <p class="lead text-white">
             Descubre nuestra deliciosa seleccion de empanadas hechas con
             ingredientes frescos y recetas tradicionales
           </p>
         </header>
+        <!-- Convertimos en elemento grip y asignamos separacion mediante gap-3 -->
+        <div class="d-grid gap-3">
+          <article class="card shadow-sm border-success overflow-hidden" id="masa">
+            <div class="row g-0 align-items-center">
+              <!-- Añadimos Boostrap donde ->
+        col-12 -> Cuando la columna lo ocupa todo que ocupe el ancho total disponible 
+        col-md-8 -> Definimos el ancho dentro de la columna 
+        p-4 -> Añadimos espacio interior 
+        -->
+              <div class="col-12 col-md-8 p-3">
+                <h2 class="card-title text-success">Masa de Empanada</h2>
 
-        <div class="lista-productos">
-          <article class="producto-empanada" id="masa">
-            <div class="contenido-producto">
-              <h2>Masa de Empanada</h2>
-              <p>
-                <strong>Ingredientes:</strong> harina, manteca/aceite, agua,
-                sal, pimenton dulce.
-              </p>
-              <p>
-                <strong>Elaboración:</strong> Mezclamos los ingredientes hasta
-                obtener una masa suave y homogénea, la dejamos reposar y luego
-                la estiramos para formar las empanadas
-              </p>
+                <p class="card-text">
+                  <strong>Ingredientes:</strong> harina, manteca/aceite, agua,
+                  sal, pimenton dulce.
+                </p>
+                <p class="card-text">
+                  <strong>Elaboración:</strong> Mezclamos los ingredientes hasta
+                  obtener una masa suave y homogénea, la dejamos reposar y luego
+                  la estiramos para formar las empanadas
+                </p>
+              </div>
+              <div class="col-12 col-md-4">
+                <img src="imagenes/empanadas/masa.jpg" alt="Masa de empanada" class="img-fluid w-100 h-100 object-fit-cover" />
+              </div>
             </div>
-            <img src="imagenes/empanadas/masa.jpg" alt="Masa de empanada" />
           </article>
 
-          <article class="producto-empanada" id="atun">
-            <div class="contenido-producto">
-              <h2>Empanada de Atún</h2>
-              <p>
-                <strong>Ingredientes:</strong> atún enlatado, cebolla, pimiento,
-                huevo duro y especias.
-              </p>
-              <p>
-                <strong>Elaboración:</strong> Rellenamos la masa con la mezcla
-                de atún y verduras, cerramos y horneamos hasta dorar.
-              </p>
+          <article class="card shadow-sm border-success overflow-hidden" id="atun">
+            <div class="row g-0 align-items-center">
+
+              <div class="col-12 col-md-8 p-3">
+                <h2 class="card-title text-success">Empanada de Atún</h2>
+
+                <p class="card-text">
+                  <strong>Ingredientes:</strong> atún enlatado, cebolla, pimiento,
+                  huevo duro y especias.
+                </p>
+
+                <p class="card-text">
+                  <strong>Elaboración:</strong> Rellenamos la masa con la mezcla
+                  de atún y verduras, cerramos y horneamos hasta dorar.
+                </p>
+              </div>
+
+              <div class="col-12 col-md-4">
+                <img src="imagenes/empanadas/empanada_atun.jpg" alt="Empanada de atún" class="img-fluid w-100 h-100 object-fit-cover">
+              </div>
+
             </div>
-            <img
-              src="imagenes/empanadas/empanada_atun.jpg"
-              alt="Empanada de atún"
-            />
           </article>
 
-          <article class="producto-empanada" id="carne">
-            <div class="contenido-producto">
-              <h2>Empanada de Carne</h2>
-              <p>
-                <strong>Ingredientes:</strong> carne picada, cebolla, pimiento,
-                huevo duro y especias.
-              </p>
-              <p>
-                <strong>Elaboración:</strong> Rellenamos la masa con la mezcla
-                de carne y verduras, cerramos y horneamos hasta dorar
-              </p>
+          <article class="card shadow-sm border-success overflow-hidden" id="carne">
+            <div class="row g-0 align-items-center">
+
+              <div class="col-12 col-md-8 p-3">
+                <h2 class="card-title text-success">Empanada de Carne</h2>
+
+                <p class="card-text">
+                  <strong>Ingredientes:</strong> carne picada, cebolla, pimiento,
+                  huevo duro y especias.
+                </p>
+
+                <p class="card-text">
+                  <strong>Elaboración:</strong> Rellenamos la masa con la mezcla
+                  de carne y verduras, cerramos y horneamos hasta dorar
+                </p>
+              </div>
+
+              <div class="col-12 col-md-4">
+                <img src="imagenes/empanadas/empanada_carne.jpg" alt="Empanada de carne" class="img-fluid w-100 h-100 object-fit-cover">
+              </div>
+
             </div>
-            <img
-              src="imagenes/empanadas/empanada_carne.jpg"
-              alt="Empanada de carne"
-            />
           </article>
 
-          <article class="producto-empanada" id="pollo">
-            <div class="contenido-producto">
-              <h2>Empanada de Pollo</h2>
-              <p>
-                <strong>Ingredientes:</strong> pollo cocido, cebolla, pimiento,
-                huevo duro y especias.
-              </p>
-              <p>
-                <strong>Elaboración:</strong> Rellenamos la masa con la mezcla
-                de pollo y verduras, cerramos y horneamos hasta dorar
-              </p>
+          <article class="card shadow-sm border-success overflow-hidden" id="pollo">
+            <div class="row g-0 align-items-center">
+              <div class="col-12 col-md-8 p-3">
+                <h2 class="card-title text-success">Empanada de Pollo</h2>
+
+                <p class="card-text">
+                  <strong>Ingredientes:</strong> pollo cocido, cebolla, pimiento,
+                  huevo duro y especias.
+                </p>
+
+                <p class="card-text">
+                  <strong>Elaboración:</strong> Rellenamos la masa con la mezcla
+                  de pollo y verduras, cerramos y horneamos hasta dorar
+                </p>
+              </div>
+
+              <div class="col-12 col-md-4">
+                <img src="imagenes/empanadas/empanada_pollo_verduras.jpg" alt="Empanada de pollo"
+                  class="img-fluid w-100 h-100 object-fit-cover">
+              </div>
             </div>
-            <img
-              src="imagenes/empanadas/empanada_pollo_verduras.jpg"
-              alt="Empanada de pollo"
-            />
           </article>
 
-          <article class="producto-empanada" id="espinacas">
-            <div class="contenido-producto">
-              <h2>Empanada de Espinacas</h2>
-              <p>
-                <strong>Ingredientes:</strong> espinacas frescas, queso,
-                cebolla y especias.
-              </p>
-              <p>
-                <strong>Elaboración:</strong> Rellenamos la masa con la mezcla
-                de espinacas y queso, cerramos y horneamos hasta dorar
-              </p>
+          <article class="card shadow-sm border-success overflow-hidden" id="espinacas">
+            <div class="row g-0 align-items-center">
+
+              <div class="col-12 col-md-8 p-3">
+                <h2 class="card-title text-success">Empanada de Espinacas</h2>
+
+                <p class="card-text">
+                  <strong>Ingredientes:</strong> espinacas frescas, queso,
+                  cebolla y especias.
+                </p>
+
+                <p class="card-text">
+                  <strong>Elaboración:</strong> Rellenamos la masa con la mezcla
+                  de espinacas y queso, cerramos y horneamos hasta dorar
+                </p>
+              </div>
+              <div class="col-12 col-md-4">
+                <img src="imagenes/empanadas/empanada_espinaca.jpg" alt="Empanada de espinacas" class="img-fluid w-100 h-100 object-fit-cover">
+              </div>
             </div>
-            <img
-              src="imagenes/empanadas/empanada_espinaca.jpg"
-              alt="Empanada de espinacas"
-            />
           </article>
         </div>
       </section>
-
-      <aside class="columna-derecha">
-        <div class="caja-empanadas">
-          <h2>Web de interés</h2>
-          <ul class="enlaces-interes">
-            <li><a href="https://www.directoalpaladar.com/">Directo al Paladar</a></li>
-            <li><a href="https://www.recetasgratis.net/">Recetas Gratis</a></li>
-            <li><a href="https://www.hogarmania.com/cocina/">Hogarmania</a></li>
-          </ul>
+      <!-- COLUMNA CENTRAL-->
+      <aside class="d-grid gap-3 col-12 col-lg-3">
+        <!-- 
+          Lo que hacemos con el header es crear la cabecera de la tarjeta separando 
+          el encabezado del contenido
+          Ademas añadimos un div con la etiqueta de cuerpo de tarjeta
+          A los titulos le añadimos la propuedad -card-title y a los p card-text
+          shadow-sm -> aplica sombra pequeña y suave  
+          bg-sucess -> Color de aprobado o correcto generalmente verde
+          text-white -> texto blanco
+          fw-bold -> grosor
+          -->
+        <!-- Primera tarjeta -->
+        <div class="card shadow-sm">
+          <div class="card-header bg-warning text-dark fw-bold">Web de interés</div>
+          <div class="card-body p-0">
+            <ul class="list-group list-group-flush">
+              <li class="p-0"><a href="https://www.directoalpaladar.com/"
+                  class="list-group-item list-group-item-action link-dark">Directo al Paladar</a></li>
+              <li class="p-0"><a href="https://www.recetasgratis.net/"
+                  class="list-group-item list-group-item-action link-dark">Recetas Gratis</a></li>
+              <li class="p-0"><a href="https://www.hogarmania.com/cocina/"
+                  class="list-group-item list-group-item-action link-dark">Hogarmania</a></li>
+            </ul>
+          </div>
         </div>
 
-        <div class="caja-empanadas">
-          <h2>Información</h2>
-          <p>
-            Las empanadas son una elaboración tradicional que permite combinar
-            diferentes ingredientes y rellenos.
-          </p>
+        <div class="card shadow-sm">
+          <div class="card-header bg-success text-white fw-bold">Información</div>
+          <div class="card-body">
+            <p class="card-text text-secondary">
+              Las empanadas son una elaboración tradicional que permite combinar
+              diferentes ingredientes y rellenos.
+            </p>
+          </div>
         </div>
       </aside>
-    </main>
+    </div>
+  </main>
 
-    <mi-footer></mi-footer>
-  </body>
+  <mi-footer></mi-footer>
+</body>
+
 </html>
